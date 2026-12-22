@@ -190,8 +190,10 @@ if "result" in st.session_state:
     st.divider()
     st.subheader("Bước 3: tạo ảnh thiết kế")
     st.caption(
-        "Mặc định AI dựng mô hình 3D đa góc nhìn (TripoSR) từ ảnh catalog, giữ đúng tỷ lệ sản phẩm, "
-        "tự tính hướng xoay về phía bàn/đảo bếp gần nhất và hòa trộn ánh sáng + bóng tiếp xúc sàn."
+        "Mặc định AI dựng mô hình 3D đã tự cân bằng mặt phẳng ngang (TripoSR), giữ đúng hình dáng & "
+        "tỷ lệ sản phẩm, tự xoay hướng hợp lý cho mọi loại nội thất (ghế → bàn/đảo bếp, "
+        "bàn trà → sofa/ghế gần nhất, sofa & kệ TV → hướng vào nhau, đèn/decor → hướng vào tâm phòng) "
+        "kèm hòa trộn ánh sáng & bóng tiếp xúc sàn."
     )
 
     if cleanup and result["selected_items"]:
@@ -228,6 +230,7 @@ if "result" in st.session_state:
             placement_masks=placement_masks,
             detected_objects=step1.get("danh_sach", []),
             removal_mask=removal_mask_arr,
+            category=product_category,
         )
 
         col_m1, col_m2, col_m3 = st.columns([2, 1, 1])
@@ -243,12 +246,13 @@ if "result" in st.session_state:
         use_manual_anchors = False
         manual_anchors = None
         yaw_offsets: dict[int, float] = {}
-        with st.expander("Xem & chỉnh hướng xoay nội thất (tự động nhận diện bàn/đảo bếp)"):
+        enabled_indices: set[int] | None = None
+        with st.expander("Xem & chỉnh hướng xoay nội thất (tự động nhận diện điểm hướng)"):
             st.caption(
-                "Mũi tên đỏ chỉ hướng mặt trước sản phẩm. Điểm cam T1/T2 là tâm bàn/đảo bếp "
-                "được AI tự động phát hiện."
+                "Mũi tên đỏ chỉ hướng mặt trước sản phẩm. Điểm cam A1/A2 là vật thể mục tiêu "
+                "được AI tự động phát hiện (sofa, bàn, ghế, kệ TV hoặc tâm phòng) để xoay đúng logic."
             )
-            use_manual_anchors = st.checkbox("Tự chỉnh vị trí bàn/đảo bếp thủ công", value=False)
+            use_manual_anchors = st.checkbox("Tự chỉnh điểm hướng (sofa/bàn/tủ) thủ công", value=False)
             if use_manual_anchors:
                 d1x = int(round(auto_anchors[0]["x"] / image_width * 100)) if len(auto_anchors) >= 1 else 42
                 d1y = int(round(auto_anchors[0]["y"] / image_height * 100)) if len(auto_anchors) >= 1 else 62
@@ -275,15 +279,25 @@ if "result" in st.session_state:
                 use_auto_anchors=not use_manual_anchors,
             )
             if plan_preview:
-                st.markdown("**Xoay tinh chỉnh từng món (tùy chọn):**")
+                st.markdown("**Chọn vị trí & xoay tinh chỉnh từng món (tùy chọn):**")
+                enabled_indices = set()
                 nudge_cols = st.columns(min(4, len(plan_preview)))
                 for idx_col, p_item in enumerate(plan_preview):
-                    nudge = nudge_cols[idx_col % len(nudge_cols)].slider(
-                        f"#{p_item['index']} {p_item['name']} (°)",
+                    col = nudge_cols[idx_col % len(nudge_cols)]
+                    keep_pos = col.checkbox(
+                        f"Đặt #{p_item['index']} {p_item['name']}",
+                        value=True,
+                        key=f"enable_pos_{product_category}_{p_item['index']}_{image_path.stem}",
+                    )
+                    if keep_pos:
+                        enabled_indices.add(p_item["index"])
+                    nudge = col.slider(
+                        f"Xoay #{p_item['index']} (°)",
                         -180,
                         180,
                         0,
                         step=5,
+                        disabled=not keep_pos,
                         key=f"yaw_nudge_{product_category}_{p_item['index']}_{image_path.stem}",
                     )
                     yaw_offsets[p_item["index"]] = float(nudge)
@@ -297,6 +311,7 @@ if "result" in st.session_state:
                     category=product_category,
                     yaw_offsets=yaw_offsets,
                     use_auto_anchors=not use_manual_anchors,
+                    enabled_indices=enabled_indices,
                 )
                 preview_img = render_orientation_preview(
                     image_path=cleanup["cleaned_path"],
@@ -305,9 +320,12 @@ if "result" in st.session_state:
                 )
                 st.image(preview_img, caption="Xem trước vị trí & hướng xoay dự kiến", width="stretch")
 
+        no_pos_selected = enabled_indices is not None and len(enabled_indices) == 0
+        if no_pos_selected:
+            st.warning("Hãy chọn ít nhất 1 vị trí đặt sản phẩm.")
         if not product_reference:
             st.warning(f"Không tìm thấy file ảnh catalog cho '{product_name}'.")
-        if st.button("Tạo ảnh thiết kế", disabled=not product_reference):
+        if st.button("Tạo ảnh thiết kế", disabled=(not product_reference) or no_pos_selected):
             st.session_state.pop("generated_image", None)
             style = str(analysis.get("style") or chosen_item.get("style") or "modern").split()[0]
             generation_prompt = (
@@ -336,6 +354,7 @@ if "result" in st.session_state:
                         detected_objects=step1.get("danh_sach", []),
                         product_category=product_category,
                         yaw_offsets=yaw_offsets,
+                        enabled_indices=enabled_indices,
                         method=gen_method,
                         harmonize=harmonize_opt,
                         add_shadow=shadow_opt,
