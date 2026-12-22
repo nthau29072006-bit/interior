@@ -1,0 +1,18 @@
+{
+    "image_id": "pexels-pu-ca-adryan-163345030-35229095",
+    "input_image": "dataset\\test_images\\pexels-pu-ca-adryan-163345030-35229095.jpg",
+    "model": "depth-anything/Depth-Anything-V2-Small-hf",
+    "depth_type": "relative",
+    "width": 2500,
+    "height": 2500,
+    "depth_map_shape": [
+        2500,
+        2500
+    ],
+    "depth_map_path": "results\\pexels-pu-ca-adryan-163345030-35229095_depth.npy",
+    "depth_visual_path": "results\\pexels-pu-ca-adryan-163345030-35229095_depth.png",
+    "depth_min": 0.4031079411506653,
+    "depth_max": 9.309698104858398,
+    "processing_time_seconds": 5.283,
+    "status": "success"
+}

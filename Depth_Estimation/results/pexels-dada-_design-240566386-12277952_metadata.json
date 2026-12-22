@@ -1,0 +1,18 @@
+{
+    "image_id": "pexels-dada-_design-240566386-12277952",
+    "input_image": "dataset\\test_images\\pexels-dada-_design-240566386-12277952.jpg",
+    "model": "depth-anything/Depth-Anything-V2-Small-hf",
+    "depth_type": "relative",
+    "width": 3840,
+    "height": 2160,
+    "depth_map_shape": [
+        2160,
+        3840
+    ],
+    "depth_map_path": "results\\pexels-dada-_design-240566386-12277952_depth.npy",
+    "depth_visual_path": "results\\pexels-dada-_design-240566386-12277952_depth.png",
+    "depth_min": 0.2750247120857239,
+    "depth_max": 6.6579461097717285,
+    "processing_time_seconds": 10.87,
+    "status": "success"
+}

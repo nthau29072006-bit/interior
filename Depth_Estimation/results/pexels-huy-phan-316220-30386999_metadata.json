@@ -1,0 +1,18 @@
+{
+    "image_id": "pexels-huy-phan-316220-30386999",
+    "input_image": "dataset\\test_images\\pexels-huy-phan-316220-30386999.jpg",
+    "model": "depth-anything/Depth-Anything-V2-Small-hf",
+    "depth_type": "relative",
+    "width": 6000,
+    "height": 4000,
+    "depth_map_shape": [
+        4000,
+        6000
+    ],
+    "depth_map_path": "results\\pexels-huy-phan-316220-30386999_depth.npy",
+    "depth_visual_path": "results\\pexels-huy-phan-316220-30386999_depth.png",
+    "depth_min": 0.29574280977249146,
+    "depth_max": 7.502211570739746,
+    "processing_time_seconds": 8.335,
+    "status": "success"
+}

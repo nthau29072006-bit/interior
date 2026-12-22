@@ -1,0 +1,28 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+ai-service/third_party/triposr-env/
+
+# Generated application output and model caches
+output/
+Depth_Estimation/results/*.npy
+
+# Local third-party checkout/archive (runtime uses TripoSR-main source)
+ai-service/third_party/TripoSR/
+ai-service/third_party/triposr-main.zip
+
+# Local settings and operating-system metadata
+.env
+.env.*
+!.env.example
+.DS_Store
+Depth_Estimation/results/pexels-artbovich-6782343_depth.npy
+Depth_Estimation/results/pexels-artbovich-6890406_depth.npy
+Depth_Estimation/results/pexels-hson-34538285_depth.npy
+Depth_Estimation/results/pexels-hson-34558085_depth.npy
+Depth_Estimation/results/pexels-quang-nguyen-vinh-222549-33326579_depth.npy

@@ -1,0 +1,18 @@
+{
+    "image_id": "pexels-hson-34558085",
+    "input_image": "dataset\\test_images\\pexels-hson-34558085.jpg",
+    "model": "depth-anything/Depth-Anything-V2-Small-hf",
+    "depth_type": "relative",
+    "width": 4465,
+    "height": 6698,
+    "depth_map_shape": [
+        6698,
+        4465
+    ],
+    "depth_map_path": "results\\pexels-hson-34558085_depth.npy",
+    "depth_visual_path": "results\\pexels-hson-34558085_depth.png",
+    "depth_min": -0.14785528182983398,
+    "depth_max": 11.365999221801758,
+    "processing_time_seconds": 9.512,
+    "status": "success"
+}

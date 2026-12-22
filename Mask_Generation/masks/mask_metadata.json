@@ -1,0 +1,60 @@
+{
+    "image_id": "room",
+    "image_width": 3840,
+    "image_height": 2160,
+    "mask_format": "grayscale_png",
+    "allowed_value": 255,
+    "protected_value": 255,
+    "missing_items": [
+        {
+            "item_name": "flower_vase",
+            "description": "Decorative flower vase",
+            "placement": "left_bedside_table",
+            "allowed_region": [
+                [
+                    0.26,
+                    0.44
+                ],
+                [
+                    0.34,
+                    0.44
+                ],
+                [
+                    0.34,
+                    0.52
+                ],
+                [
+                    0.26,
+                    0.52
+                ]
+            ],
+            "mask_path": "masks/flower_vase.png"
+        },
+        {
+            "item_name": "small_book",
+            "description": "Small decorative book",
+            "placement": "left_bedside_table",
+            "allowed_region": [
+                [
+                    0.36,
+                    0.44
+                ],
+                [
+                    0.43,
+                    0.44
+                ],
+                [
+                    0.43,
+                    0.52
+                ],
+                [
+                    0.36,
+                    0.52
+                ]
+            ],
+            "mask_path": "masks/small_book.png"
+        }
+    ],
+    "combined_mask": "masks/allowed_mask.png",
+    "protected_mask": "masks/protected_mask.png"
+}

@@ -1,0 +1,18 @@
+{
+    "image_id": "pexels-sherine-197682976-37044770",
+    "input_image": "dataset\\test_images\\pexels-sherine-197682976-37044770.jpg",
+    "model": "depth-anything/Depth-Anything-V2-Small-hf",
+    "depth_type": "relative",
+    "width": 3024,
+    "height": 4032,
+    "depth_map_shape": [
+        4032,
+        3024
+    ],
+    "depth_map_path": "results\\pexels-sherine-197682976-37044770_depth.npy",
+    "depth_visual_path": "results\\pexels-sherine-197682976-37044770_depth.png",
+    "depth_min": 0.09419533610343933,
+    "depth_max": 8.488941192626953,
+    "processing_time_seconds": 7.105,
+    "status": "success"
+}

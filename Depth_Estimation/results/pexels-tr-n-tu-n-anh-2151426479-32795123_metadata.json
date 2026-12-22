@@ -1,0 +1,18 @@
+{
+    "image_id": "pexels-tr-n-tu-n-anh-2151426479-32795123",
+    "input_image": "dataset\\test_images\\pexels-tr-n-tu-n-anh-2151426479-32795123.jpg",
+    "model": "depth-anything/Depth-Anything-V2-Small-hf",
+    "depth_type": "relative",
+    "width": 2944,
+    "height": 4096,
+    "depth_map_shape": [
+        4096,
+        2944
+    ],
+    "depth_map_path": "results\\pexels-tr-n-tu-n-anh-2151426479-32795123_depth.npy",
+    "depth_visual_path": "results\\pexels-tr-n-tu-n-anh-2151426479-32795123_depth.png",
+    "depth_min": -0.29837265610694885,
+    "depth_max": 6.934676170349121,
+    "processing_time_seconds": 7.336,
+    "status": "success"
+}

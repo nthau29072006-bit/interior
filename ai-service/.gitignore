@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+
+# Environment variables
+.env
+
+# Model weights and datasets
+*.pt
+*.pth
+*.safetensors
+datasets/
+outputs/

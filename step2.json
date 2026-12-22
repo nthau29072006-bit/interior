@@ -1,0 +1,45 @@
+{
+  "status": "success",
+  "input_context": {
+    "prompt": "Thiết kế phòng khách hiện đại tối giản, ngân sách khoảng 10 triệu",
+    "room_type": "living_room",
+    "style": "Modern",
+    "target_categories": ["sofa", "table", "chair", "decor"]
+  },
+  "budget_summary": {
+    "budget_limit_vnd": 10000000,
+    "total_cost_vnd": 9719000,
+    "remaining_budget_vnd": 281000,
+    "is_unlimited": false
+  },
+  "stats": {
+    "filtered_pool_count": 38,
+    "ranked_candidates_count": 16,
+    "selected_count": 4
+  },
+  "selected_items": [
+    {
+      "product_id": "SP012",
+      "name": "Quả Địa Cầu Trắng / Vàng Lớn",
+      "category": "decor",
+      "style": "Modern",
+      "price_vnd": 4690000,
+      "image_path": "raw_pictures/decor/SP012.png",
+      "scores": {
+        "final_score": 0.4558,
+        "clip_score": 0.4258,
+        "bonus_score": 0.03
+      }
+    }
+  ],
+  "skipped_items": [
+    {
+      "product_id": "SP001",
+      "name": "Sofa Băng Hiện Đại",
+      "category": "sofa",
+      "price_vnd": 8500000,
+      "final_score": 0.4810,
+      "skip_reason": "over_budget"
+    }
+  ]
+}

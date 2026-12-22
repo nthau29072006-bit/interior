@@ -1,0 +1,53 @@
+{
+    "image_id": "room",
+    "missing_items": [
+        {
+            "item_name": "flower_vase",
+            "description": "Decorative flower vase",
+            "placement": "left_bedside_table",
+            "allowed_region": [
+                [
+                    0.26,
+                    0.44
+                ],
+                [
+                    0.34,
+                    0.44
+                ],
+                [
+                    0.34,
+                    0.52
+                ],
+                [
+                    0.26,
+                    0.52
+                ]
+            ],
+            "mask_path": "masks/flower_vase.png"
+        },
+        {
+            "item_name": "small_book",
+            "description": "Small decorative book",
+            "placement": "left_bedside_table",
+            "allowed_region": [
+                [
+                    0.36,
+                    0.44
+                ],
+                [
+                    0.43,
+                    0.44
+                ],
+                [
+                    0.43,
+                    0.52
+                ],
+                [
+                    0.36,
+                    0.52
+                ]
+            ],
+            "mask_path": "masks/small_book.png"
+        }
+    ]
+}

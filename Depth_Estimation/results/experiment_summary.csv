@@ -1,0 +1,21 @@
+﻿image_id,input_image,width,height,depth_map_shape,processing_time_seconds,status
+pexels-artbovich-6782343,dataset\test_images\pexels-artbovich-6782343.jpg,4912,6617,"[6617, 4912]",5.388,success
+pexels-artbovich-6890406,dataset\test_images\pexels-artbovich-6890406.jpg,6147,4650,"[4650, 6147]",4.861,success
+pexels-cheng-shi-song-427082720-40142154,dataset\test_images\pexels-cheng-shi-song-427082720-40142154.jpg,4032,6048,"[6048, 4032]",7.416,success
+pexels-d-c-dao-447174024-15456211,dataset\test_images\pexels-d-c-dao-447174024-15456211.jpg,2700,1800,"[1800, 2700]",4.43,success
+pexels-dada-_design-240566386-12277952,dataset\test_images\pexels-dada-_design-240566386-12277952.jpg,3840,2160,"[2160, 3840]",5.355,success
+pexels-hakimsatoso-3634740,dataset\test_images\pexels-hakimsatoso-3634740.jpg,3264,4928,"[4928, 3264]",4.758,success
+pexels-hson-34538285,dataset\test_images\pexels-hson-34538285.jpg,6679,4453,"[4453, 6679]",5.261,success
+pexels-hson-34558085,dataset\test_images\pexels-hson-34558085.jpg,4465,6698,"[6698, 4465]",5.08,success
+pexels-huy-phan-316220-30386999,dataset\test_images\pexels-huy-phan-316220-30386999.jpg,6000,4000,"[4000, 6000]",5.411,success
+pexels-l-ng-studio-3030613-16648045,dataset\test_images\pexels-l-ng-studio-3030613-16648045.jpg,2954,1969,"[1969, 2954]",3.439,success
+pexels-l-ng-studio-3030613-16648046,dataset\test_images\pexels-l-ng-studio-3030613-16648046.jpg,2954,1969,"[1969, 2954]",3.369,success
+pexels-pu-ca-adryan-163345030-35229095,dataset\test_images\pexels-pu-ca-adryan-163345030-35229095.jpg,2500,2500,"[2500, 2500]",2.21,success
+pexels-quang-nguyen-vinh-222549-33326579,dataset\test_images\pexels-quang-nguyen-vinh-222549-33326579.jpg,7008,4672,"[4672, 7008]",5.978,success
+pexels-quang-nguyen-vinh-222549-6876823,dataset\test_images\pexels-quang-nguyen-vinh-222549-6876823.jpg,5764,3843,"[3843, 5764]",5.162,success
+pexels-raufik-37537192,dataset\test_images\pexels-raufik-37537192.jpg,3024,4032,"[4032, 3024]",4.06,success
+pexels-shaza-jocarlos-841367558-39733040,dataset\test_images\pexels-shaza-jocarlos-841367558-39733040.jpg,4000,3000,"[3000, 4000]",3.499,success
+pexels-sherine-197682976-37044770,dataset\test_images\pexels-sherine-197682976-37044770.jpg,3024,4032,"[4032, 3024]",4.993,success
+pexels-the-ghazi-2152398165-36353300,dataset\test_images\pexels-the-ghazi-2152398165-36353300.jpg,3840,2543,"[2543, 3840]",5.213,success
+pexels-thoinamcao-22743858,dataset\test_images\pexels-thoinamcao-22743858.jpg,5712,4153,"[4153, 5712]",8.814,success
+pexels-tr-n-tu-n-anh-2151426479-32795123,dataset\test_images\pexels-tr-n-tu-n-anh-2151426479-32795123.jpg,2944,4096,"[4096, 2944]",9.674,success

@@ -1,0 +1,18 @@
+{
+    "image_id": "pexels-shaza-jocarlos-841367558-39733040",
+    "input_image": "dataset\\test_images\\pexels-shaza-jocarlos-841367558-39733040.jpg",
+    "model": "depth-anything/Depth-Anything-V2-Small-hf",
+    "depth_type": "relative",
+    "width": 4000,
+    "height": 3000,
+    "depth_map_shape": [
+        3000,
+        4000
+    ],
+    "depth_map_path": "results\\pexels-shaza-jocarlos-841367558-39733040_depth.npy",
+    "depth_visual_path": "results\\pexels-shaza-jocarlos-841367558-39733040_depth.png",
+    "depth_min": 0.535687267780304,
+    "depth_max": 7.997169017791748,
+    "processing_time_seconds": 7.206,
+    "status": "success"
+}

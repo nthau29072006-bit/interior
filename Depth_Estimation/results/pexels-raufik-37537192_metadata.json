@@ -1,0 +1,18 @@
+{
+    "image_id": "pexels-raufik-37537192",
+    "input_image": "dataset\\test_images\\pexels-raufik-37537192.jpg",
+    "model": "depth-anything/Depth-Anything-V2-Small-hf",
+    "depth_type": "relative",
+    "width": 3024,
+    "height": 4032,
+    "depth_map_shape": [
+        4032,
+        3024
+    ],
+    "depth_map_path": "results\\pexels-raufik-37537192_depth.npy",
+    "depth_visual_path": "results\\pexels-raufik-37537192_depth.png",
+    "depth_min": -0.29424962401390076,
+    "depth_max": 7.638213634490967,
+    "processing_time_seconds": 6.669,
+    "status": "success"
+}

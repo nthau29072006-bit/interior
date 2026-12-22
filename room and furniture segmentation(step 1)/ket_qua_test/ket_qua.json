@@ -1,0 +1,2905 @@
+[
+    {
+        "anh": "istockphoto-1225431134-612x612.webp",
+        "phong": "phong_an",
+        "do_tin_cay_phong": 0.369,
+        "so_noi_that": 2,
+        "chi_tiet": {
+            "Cabinet#Shelf": 1,
+            "Plant": 1
+        },
+        "danh_sach": [
+            {
+                "ten": "Cabinet#Shelf",
+                "loai": "Cabinet#Shelf",
+                "do_tin_cay": 0.585,
+                "bbox": [
+                    31.8,
+                    0.0,
+                    530.0,
+                    408.0
+                ]
+            },
+            {
+                "ten": "Plant",
+                "loai": "Plant",
+                "do_tin_cay": 0.755,
+                "bbox": [
+                    490.9,
+                    113.0,
+                    611.9,
+                    385.2
+                ]
+            }
+        ]
+    },
+    {
+        "anh": "istockphoto-1990444472-612x612.webp",
+        "phong": "phong_khach",
+        "do_tin_cay_phong": 1.0,
+        "so_noi_that": 7,
+        "chi_tiet": {
+            "Chair#Stool": 1,
+            "Sofa": 2,
+            "Curtain": 1,
+            "Lamp": 1,
+            "Table": 1,
+            "Plant": 1
+        },
+        "danh_sach": [
+            {
+                "ten": "Chair#Stool",
+                "loai": "Chair#Stool",
+                "do_tin_cay": 0.387,
+                "bbox": [
+                    191.4,
+                    184.0,
+                    266.4,
+                    260.2
+                ]
+            },
+            {
+                "ten": "Sofa 1",
+                "loai": "Sofa",
+                "do_tin_cay": 0.417,
+                "bbox": [
+                    190.8,
+                    183.5,
+                    267.2,
+                    258.7
+                ]
+            },
+            {
+                "ten": "Curtain",
+                "loai": "Curtain",
+                "do_tin_cay": 0.365,
+                "bbox": [
+                    260.8,
+                    62.9,
+                    390.9,
+                    239.5
+                ]
+            },
+            {
+                "ten": "Lamp",
+                "loai": "Lamp",
+                "do_tin_cay": 0.903,
+                "bbox": [
+                    271.4,
+                    0.0,
+                    382.0,
+                    89.7
+                ]
+            },
+            {
+                "ten": "Table",
+                "loai": "Table",
+                "do_tin_cay": 0.866,
+                "bbox": [
+                    264.4,
+                    240.6,
+                    389.2,
+                    294.5
+                ]
+            },
+            {
+                "ten": "Sofa 2",
+                "loai": "Sofa",
+                "do_tin_cay": 0.865,
+                "bbox": [
+                    301.6,
+                    187.4,
+                    482.2,
+                    272.2
+                ]
+            },
+            {
+                "ten": "Plant",
+                "loai": "Plant",
+                "do_tin_cay": 0.77,
+                "bbox": [
+                    551.2,
+                    111.7,
+                    611.5,
+                    318.6
+                ]
+            }
+        ]
+    },
+    {
+        "anh": "istockphoto-2234603757-612x612.webp",
+        "phong": "phong_khach",
+        "do_tin_cay_phong": 0.44,
+        "so_noi_that": 7,
+        "chi_tiet": {
+            "Sofa": 1,
+            "Chair#Stool": 2,
+            "Plant": 2,
+            "Table": 1,
+            "Home-appliance": 1
+        },
+        "danh_sach": [
+            {
+                "ten": "Sofa",
+                "loai": "Sofa",
+                "do_tin_cay": 0.461,
+                "bbox": [
+                    35.7,
+                    250.7,
+                    175.9,
+                    363.4
+                ]
+            },
+            {
+                "ten": "Chair#Stool 1",
+                "loai": "Chair#Stool",
+                "do_tin_cay": 0.681,
+                "bbox": [
+                    36.3,
+                    251.3,
+                    176.5,
+                    365.9
+                ]
+            },
+            {
+                "ten": "Plant 1",
+                "loai": "Plant",
+                "do_tin_cay": 0.821,
+                "bbox": [
+                    175.9,
+                    125.5,
+                    277.6,
+                    343.7
+                ]
+            },
+            {
+                "ten": "Chair#Stool 2",
+                "loai": "Chair#Stool",
+                "do_tin_cay": 0.691,
+                "bbox": [
+                    331.1,
+                    235.6,
+                    419.9,
+                    352.9
+                ]
+            },
+            {
+                "ten": "Plant 2",
+                "loai": "Plant",
+                "do_tin_cay": 0.414,
+                "bbox": [
+                    413.8,
+                    124.6,
+                    449.4,
+                    186.3
+                ]
+            },
+            {
+                "ten": "Table",
+                "loai": "Table",
+                "do_tin_cay": 0.279,
+                "bbox": [
+                    398.6,
+                    251.2,
+                    516.7,
+                    353.7
+                ]
+            },
+            {
+                "ten": "Home-appliance",
+                "loai": "Home-appliance",
+                "do_tin_cay": 0.303,
+                "bbox": [
+                    437.7,
+                    180.5,
+                    510.6,
+                    254.9
+                ]
+            }
+        ]
+    },
+    {
+        "anh": "istockphoto-2240224538-612x612.webp",
+        "phong": "bep",
+        "do_tin_cay_phong": 0.652,
+        "so_noi_that": 8,
+        "chi_tiet": {
+            "Plant": 3,
+            "Chair#Stool": 3,
+            "Table": 1,
+            "Cabinet#Shelf": 1
+        },
+        "danh_sach": [
+            {
+                "ten": "Plant 1",
+                "loai": "Plant",
+                "do_tin_cay": 0.781,
+                "bbox": [
+                    3.4,
+                    161.3,
+                    77.1,
+                    323.1
+                ]
+            },
+            {
+                "ten": "Chair#Stool 1",
+                "loai": "Chair#Stool",
+                "do_tin_cay": 0.774,
+                "bbox": [
+                    101.8,
+                    255.4,
+                    156.0,
+                    321.7
+                ]
+            },
+            {
+                "ten": "Chair#Stool 2",
+                "loai": "Chair#Stool",
+                "do_tin_cay": 0.64,
+                "bbox": [
+                    177.9,
+                    255.3,
+                    219.8,
+                    318.8
+                ]
+            },
+            {
+                "ten": "Plant 2",
+                "loai": "Plant",
+                "do_tin_cay": 0.871,
+                "bbox": [
+                    230.4,
+                    213.4,
+                    266.5,
+                    251.7
+                ]
+            },
+            {
+                "ten": "Table",
+                "loai": "Table",
+                "do_tin_cay": 0.658,
+                "bbox": [
+                    211.9,
+                    295.6,
+                    397.7,
+                    351.3
+                ]
+            },
+            {
+                "ten": "Plant 3",
+                "loai": "Plant",
+                "do_tin_cay": 0.398,
+                "bbox": [
+                    296.5,
+                    94.7,
+                    339.8,
+                    121.7
+                ]
+            },
+            {
+                "ten": "Cabinet#Shelf",
+                "loai": "Cabinet#Shelf",
+                "do_tin_cay": 0.274,
+                "bbox": [
+                    209.1,
+                    93.8,
+                    531.8,
+                    318.0
+                ]
+            },
+            {
+                "ten": "Chair#Stool 3",
+                "loai": "Chair#Stool",
+                "do_tin_cay": 0.277,
+                "bbox": [
+                    500.8,
+                    285.2,
+                    603.2,
+                    356.1
+                ]
+            }
+        ]
+    },
+    {
+        "anh": "photo-1484154218962-a197022b5858.avif",
+        "phong": "bep",
+        "do_tin_cay_phong": 0.968,
+        "so_noi_that": 7,
+        "chi_tiet": {
+            "Door": 1,
+            "Cabinet#Shelf": 1,
+            "Chair#Stool": 2,
+            "Lamp": 2,
+            "Decoration": 1
+        },
+        "danh_sach": [
+            {
+                "ten": "Door",
+                "loai": "Door",
+                "do_tin_cay": 0.471,
+                "bbox": [
+                    63.3,
+                    72.5,
+                    126.2,
+                    332.0
+                ]
+            },
+            {
+                "ten": "Cabinet#Shelf",
+                "loai": "Cabinet#Shelf",
+                "do_tin_cay": 0.335,
+                "bbox": [
+                    177.0,
+                    181.9,
+                    244.5,
+                    259.7
+                ]
+            },
+            {
+                "ten": "Chair#Stool 1",
+                "loai": "Chair#Stool",
+                "do_tin_cay": 0.283,
+                "bbox": [
+                    323.2,
+                    249.0,
+                    380.0,
+                    332.0
+                ]
+            },
+            {
+                "ten": "Lamp 1",
+                "loai": "Lamp",
+                "do_tin_cay": 0.853,
+                "bbox": [
+                    328.7,
+                    0.0,
+                    381.8,
+                    77.2
+                ]
+            },
+            {
+                "ten": "Lamp 2",
+                "loai": "Lamp",
+                "do_tin_cay": 0.868,
+                "bbox": [
+                    415.0,
+                    0.0,
+                    476.5,
+                    75.4
+                ]
+            },
+            {
+                "ten": "Chair#Stool 2",
+                "loai": "Chair#Stool",
+                "do_tin_cay": 0.365,
+                "bbox": [
+                    414.4,
+                    249.3,
+                    485.9,
+                    332.0
+                ]
+            },
+            {
+                "ten": "Decoration",
+                "loai": "Decoration",
+                "do_tin_cay": 0.417,
+                "bbox": [
+                    438.7,
+                    93.7,
+                    486.9,
+                    162.2
+                ]
+            }
+        ]
+    },
+    {
+        "anh": "photo-1584622650111-993a426fbf0a.avif",
+        "phong": "phong_tam",
+        "do_tin_cay_phong": 0.841,
+        "so_noi_that": 3,
+        "chi_tiet": {
+            "Home-appliance": 1,
+            "Table": 1,
+            "Plant": 1
+        },
+        "danh_sach": [
+            {
+                "ten": "Home-appliance",
+                "loai": "Home-appliance",
+                "do_tin_cay": 0.865,
+                "bbox": [
+                    213.6,
+                    160.6,
+                    258.0,
+                    229.7
+                ]
+            },
+            {
+                "ten": "Table",
+                "loai": "Table",
+                "do_tin_cay": 0.339,
+                "bbox": [
+                    293.5,
+                    206.6,
+                    500.0,
+                    333.0
+                ]
+            },
+            {
+                "ten": "Plant",
+                "loai": "Plant",
+                "do_tin_cay": 0.888,
+                "bbox": [
+                    408.1,
+                    104.3,
+                    498.9,
+                    242.7
+                ]
+            }
+        ]
+    },
+    {
+        "anh": "photo-1595846519845-68e298c2edd8.avif",
+        "phong": "phong_khach",
+        "do_tin_cay_phong": 0.989,
+        "so_noi_that": 14,
+        "chi_tiet": {
+            "Plant": 3,
+            "Decoration": 4,
+            "Sofa": 1,
+            "Chair#Stool": 2,
+            "Table": 2,
+            "Lamp": 1,
+            "Home-appliance": 1
+        },
+        "danh_sach": [
+            {
+                "ten": "Plant 1",
+                "loai": "Plant",
+                "do_tin_cay": 0.736,
+                "bbox": [
+                    1.0,
+                    94.5,
+                    67.8,
+                    185.9
+                ]
+            },
+            {
+                "ten": "Decoration 1",
+                "loai": "Decoration",
+                "do_tin_cay": 0.377,
+                "bbox": [
+                    21.7,
+                    17.6,
+                    145.9,
+                    149.0
+                ]
+            },
+            {
+                "ten": "Sofa",
+                "loai": "Sofa",
+                "do_tin_cay": 0.403,
+                "bbox": [
+                    29.1,
+                    167.9,
+                    204.6,
+                    333.0
+                ]
+            },
+            {
+                "ten": "Decoration 2",
+                "loai": "Decoration",
+                "do_tin_cay": 0.601,
+                "bbox": [
+                    155.2,
+                    56.4,
+                    201.2,
+                    97.5
+                ]
+            },
+            {
+                "ten": "Plant 2",
+                "loai": "Plant",
+                "do_tin_cay": 0.382,
+                "bbox": [
+                    168.9,
+                    102.7,
+                    205.1,
+                    166.7
+                ]
+            },
+            {
+                "ten": "Chair#Stool 1",
+                "loai": "Chair#Stool",
+                "do_tin_cay": 0.615,
+                "bbox": [
+                    189.5,
+                    136.3,
+                    234.9,
+                    204.5
+                ]
+            },
+            {
+                "ten": "Plant 3",
+                "loai": "Plant",
+                "do_tin_cay": 0.252,
+                "bbox": [
+                    210.6,
+                    184.8,
+                    243.1,
+                    216.2
+                ]
+            },
+            {
+                "ten": "Table 1",
+                "loai": "Table",
+                "do_tin_cay": 0.581,
+                "bbox": [
+                    188.5,
+                    231.5,
+                    272.3,
+                    333.0
+                ]
+            },
+            {
+                "ten": "Decoration 3",
+                "loai": "Decoration",
+                "do_tin_cay": 0.498,
+                "bbox": [
+                    212.5,
+                    39.9,
+                    255.7,
+                    116.2
+                ]
+            },
+            {
+                "ten": "Table 2",
+                "loai": "Table",
+                "do_tin_cay": 0.774,
+                "bbox": [
+                    262.1,
+                    131.7,
+                    385.9,
+                    199.1
+                ]
+            },
+            {
+                "ten": "Chair#Stool 2",
+                "loai": "Chair#Stool",
+                "do_tin_cay": 0.873,
+                "bbox": [
+                    278.7,
+                    176.3,
+                    377.5,
+                    280.7
+                ]
+            },
+            {
+                "ten": "Lamp",
+                "loai": "Lamp",
+                "do_tin_cay": 0.777,
+                "bbox": [
+                    307.2,
+                    19.8,
+                    379.7,
+                    36.6
+                ]
+            },
+            {
+                "ten": "Decoration 4",
+                "loai": "Decoration",
+                "do_tin_cay": 0.561,
+                "bbox": [
+                    337.4,
+                    52.0,
+                    383.1,
+                    107.1
+                ]
+            },
+            {
+                "ten": "Home-appliance",
+                "loai": "Home-appliance",
+                "do_tin_cay": 0.369,
+                "bbox": [
+                    386.9,
+                    92.1,
+                    460.8,
+                    178.0
+                ]
+            }
+        ]
+    },
+    {
+        "anh": "photo-1600489000022-c2086d79f9d4.avif",
+        "phong": "bep",
+        "do_tin_cay_phong": 0.948,
+        "so_noi_that": 5,
+        "chi_tiet": {
+            "Home-appliance": 1,
+            "Lamp": 1,
+            "Plant": 1,
+            "Cabinet#Shelf": 1,
+            "Door": 1
+        },
+        "danh_sach": [
+            {
+                "ten": "Home-appliance",
+                "loai": "Home-appliance",
+                "do_tin_cay": 0.451,
+                "bbox": [
+                    87.7,
+                    249.3,
+                    113.5,
+                    311.8
+                ]
+            },
+            {
+                "ten": "Lamp",
+                "loai": "Lamp",
+                "do_tin_cay": 0.831,
+                "bbox": [
+                    138.2,
+                    161.7,
+                    229.3,
+                    230.9
+                ]
+            },
+            {
+                "ten": "Plant",
+                "loai": "Plant",
+                "do_tin_cay": 0.791,
+                "bbox": [
+                    170.5,
+                    348.7,
+                    214.0,
+                    386.3
+                ]
+            },
+            {
+                "ten": "Cabinet#Shelf",
+                "loai": "Cabinet#Shelf",
+                "do_tin_cay": 0.316,
+                "bbox": [
+                    351.4,
+                    390.4,
+                    494.7,
+                    641.0
+                ]
+            },
+            {
+                "ten": "Door",
+                "loai": "Door",
+                "do_tin_cay": 0.684,
+                "bbox": [
+                    403.5,
+                    65.8,
+                    492.2,
+                    282.8
+                ]
+            }
+        ]
+    },
+    {
+        "anh": "photo-1600494603989-9650cf6ddd3d.avif",
+        "phong": "phong_khach",
+        "do_tin_cay_phong": 0.903,
+        "so_noi_that": 13,
+        "chi_tiet": {
+            "Curtain": 3,
+            "Sofa": 1,
+            "Table": 2,
+            "Chair#Stool": 3,
+            "Decoration": 2,
+            "Plant": 1,
+            "Home-appliance": 1
+        },
+        "danh_sach": [
+            {
+                "ten": "Curtain 1",
+                "loai": "Curtain",
+                "do_tin_cay": 0.326,
+                "bbox": [
+                    0.5,
+                    0.5,
+                    38.7,
+                    224.9
+                ]
+            },
+            {
+                "ten": "Sofa",
+                "loai": "Sofa",
+                "do_tin_cay": 0.257,
+                "bbox": [
+                    0.9,
+                    214.2,
+                    75.1,
+                    273.8
+                ]
+            },
+            {
+                "ten": "Curtain 2",
+                "loai": "Curtain",
+                "do_tin_cay": 0.482,
+                "bbox": [
+                    2.4,
+                    0.3,
+                    174.7,
+                    269.1
+                ]
+            },
+            {
+                "ten": "Table 1",
+                "loai": "Table",
+                "do_tin_cay": 0.334,
+                "bbox": [
+                    67.6,
+                    265.3,
+                    140.7,
+                    354.0
+                ]
+            },
+            {
+                "ten": "Chair#Stool 1",
+                "loai": "Chair#Stool",
+                "do_tin_cay": 0.284,
+                "bbox": [
+                    68.7,
+                    267.2,
+                    141.3,
+                    356.5
+                ]
+            },
+            {
+                "ten": "Curtain 3",
+                "loai": "Curtain",
+                "do_tin_cay": 0.463,
+                "bbox": [
+                    107.2,
+                    38.7,
+                    172.0,
+                    255.3
+                ]
+            },
+            {
+                "ten": "Chair#Stool 2",
+                "loai": "Chair#Stool",
+                "do_tin_cay": 0.854,
+                "bbox": [
+                    141.6,
+                    206.8,
+                    226.7,
+                    314.5
+                ]
+            },
+            {
+                "ten": "Decoration 1",
+                "loai": "Decoration",
+                "do_tin_cay": 0.7,
+                "bbox": [
+                    180.5,
+                    103.7,
+                    223.9,
+                    191.1
+                ]
+            },
+            {
+                "ten": "Plant",
+                "loai": "Plant",
+                "do_tin_cay": 0.593,
+                "bbox": [
+                    207.6,
+                    145.7,
+                    266.1,
+                    289.2
+                ]
+            },
+            {
+                "ten": "Chair#Stool 3",
+                "loai": "Chair#Stool",
+                "do_tin_cay": 0.515,
+                "bbox": [
+                    266.8,
+                    201.7,
+                    351.9,
+                    312.4
+                ]
+            },
+            {
+                "ten": "Home-appliance",
+                "loai": "Home-appliance",
+                "do_tin_cay": 0.35,
+                "bbox": [
+                    307.5,
+                    156.2,
+                    362.7,
+                    202.2
+                ]
+            },
+            {
+                "ten": "Table 2",
+                "loai": "Table",
+                "do_tin_cay": 0.734,
+                "bbox": [
+                    307.5,
+                    201.0,
+                    420.6,
+                    316.4
+                ]
+            },
+            {
+                "ten": "Decoration 2",
+                "loai": "Decoration",
+                "do_tin_cay": 0.433,
+                "bbox": [
+                    368.6,
+                    92.6,
+                    416.2,
+                    152.2
+                ]
+            }
+        ]
+    },
+    {
+        "anh": "photo-1613685303404-19f881533316.avif",
+        "phong": "phong_khach",
+        "do_tin_cay_phong": 0.821,
+        "so_noi_that": 10,
+        "chi_tiet": {
+            "Decoration": 1,
+            "Table": 1,
+            "Chair#Stool": 1,
+            "Door": 1,
+            "Cabinet#Shelf": 2,
+            "Sofa": 1,
+            "Lamp": 2,
+            "Plant": 1
+        },
+        "danh_sach": [
+            {
+                "ten": "Decoration",
+                "loai": "Decoration",
+                "do_tin_cay": 0.532,
+                "bbox": [
+                    0.4,
+                    13.1,
+                    119.2,
+                    246.7
+                ]
+            },
+            {
+                "ten": "Table",
+                "loai": "Table",
+                "do_tin_cay": 0.764,
+                "bbox": [
+                    1.6,
+                    217.4,
+                    143.7,
+                    359.6
+                ]
+            },
+            {
+                "ten": "Chair#Stool",
+                "loai": "Chair#Stool",
+                "do_tin_cay": 0.888,
+                "bbox": [
+                    88.0,
+                    190.9,
+                    195.3,
+                    340.5
+                ]
+            },
+            {
+                "ten": "Door",
+                "loai": "Door",
+                "do_tin_cay": 0.792,
+                "bbox": [
+                    116.9,
+                    124.3,
+                    186.6,
+                    234.8
+                ]
+            },
+            {
+                "ten": "Cabinet#Shelf 1",
+                "loai": "Cabinet#Shelf",
+                "do_tin_cay": 0.5,
+                "bbox": [
+                    219.1,
+                    171.1,
+                    308.5,
+                    282.3
+                ]
+            },
+            {
+                "ten": "Sofa",
+                "loai": "Sofa",
+                "do_tin_cay": 0.502,
+                "bbox": [
+                    329.3,
+                    206.0,
+                    426.8,
+                    326.3
+                ]
+            },
+            {
+                "ten": "Lamp 1",
+                "loai": "Lamp",
+                "do_tin_cay": 0.263,
+                "bbox": [
+                    372.3,
+                    106.0,
+                    406.0,
+                    149.2
+                ]
+            },
+            {
+                "ten": "Lamp 2",
+                "loai": "Lamp",
+                "do_tin_cay": 0.32,
+                "bbox": [
+                    373.3,
+                    105.4,
+                    406.9,
+                    244.6
+                ]
+            },
+            {
+                "ten": "Plant",
+                "loai": "Plant",
+                "do_tin_cay": 0.576,
+                "bbox": [
+                    420.1,
+                    104.5,
+                    461.5,
+                    137.2
+                ]
+            },
+            {
+                "ten": "Cabinet#Shelf 2",
+                "loai": "Cabinet#Shelf",
+                "do_tin_cay": 0.362,
+                "bbox": [
+                    420.9,
+                    113.8,
+                    489.6,
+                    357.0
+                ]
+            }
+        ]
+    },
+    {
+        "anh": "photo-1615874959474-d609969a20ed.avif",
+        "phong": "phong_ngu",
+        "do_tin_cay_phong": 0.998,
+        "so_noi_that": 10,
+        "chi_tiet": {
+            "Plant": 6,
+            "Cabinet#Shelf": 1,
+            "Lamp": 1,
+            "Bed": 1,
+            "Door": 1
+        },
+        "danh_sach": [
+            {
+                "ten": "Plant 1",
+                "loai": "Plant",
+                "do_tin_cay": 0.424,
+                "bbox": [
+                    0.2,
+                    275.0,
+                    52.5,
+                    341.5
+                ]
+            },
+            {
+                "ten": "Plant 2",
+                "loai": "Plant",
+                "do_tin_cay": 0.615,
+                "bbox": [
+                    1.1,
+                    162.9,
+                    57.0,
+                    340.3
+                ]
+            },
+            {
+                "ten": "Cabinet#Shelf",
+                "loai": "Cabinet#Shelf",
+                "do_tin_cay": 0.841,
+                "bbox": [
+                    0.4,
+                    332.2,
+                    76.5,
+                    433.0
+                ]
+            },
+            {
+                "ten": "Lamp",
+                "loai": "Lamp",
+                "do_tin_cay": 0.636,
+                "bbox": [
+                    220.3,
+                    74.7,
+                    281.0,
+                    208.5
+                ]
+            },
+            {
+                "ten": "Plant 3",
+                "loai": "Plant",
+                "do_tin_cay": 0.377,
+                "bbox": [
+                    241.9,
+                    235.9,
+                    267.5,
+                    301.7
+                ]
+            },
+            {
+                "ten": "Bed",
+                "loai": "Bed",
+                "do_tin_cay": 0.785,
+                "bbox": [
+                    73.3,
+                    257.9,
+                    455.3,
+                    489.4
+                ]
+            },
+            {
+                "ten": "Plant 4",
+                "loai": "Plant",
+                "do_tin_cay": 0.265,
+                "bbox": [
+                    287.2,
+                    213.6,
+                    319.3,
+                    257.7
+                ]
+            },
+            {
+                "ten": "Plant 5",
+                "loai": "Plant",
+                "do_tin_cay": 0.41,
+                "bbox": [
+                    296.6,
+                    271.0,
+                    318.7,
+                    292.0
+                ]
+            },
+            {
+                "ten": "Door",
+                "loai": "Door",
+                "do_tin_cay": 0.484,
+                "bbox": [
+                    387.4,
+                    105.5,
+                    477.4,
+                    348.3
+                ]
+            },
+            {
+                "ten": "Plant 6",
+                "loai": "Plant",
+                "do_tin_cay": 0.779,
+                "bbox": [
+                    429.3,
+                    222.3,
+                    499.5,
+                    452.4
+                ]
+            }
+        ]
+    },
+    {
+        "anh": "photo-1616047006789-b7af5afb8c20.avif",
+        "phong": "phong_khach",
+        "do_tin_cay_phong": 0.991,
+        "so_noi_that": 6,
+        "chi_tiet": {
+            "Lamp": 1,
+            "Plant": 2,
+            "Table": 1,
+            "Decoration": 1,
+            "Sofa": 1
+        },
+        "danh_sach": [
+            {
+                "ten": "Lamp",
+                "loai": "Lamp",
+                "do_tin_cay": 0.472,
+                "bbox": [
+                    27.5,
+                    229.1,
+                    83.9,
+                    313.1
+                ]
+            },
+            {
+                "ten": "Plant 1",
+                "loai": "Plant",
+                "do_tin_cay": 0.427,
+                "bbox": [
+                    136.7,
+                    307.2,
+                    178.7,
+                    347.8
+                ]
+            },
+            {
+                "ten": "Table",
+                "loai": "Table",
+                "do_tin_cay": 0.736,
+                "bbox": [
+                    103.4,
+                    330.7,
+                    244.3,
+                    428.0
+                ]
+            },
+            {
+                "ten": "Decoration",
+                "loai": "Decoration",
+                "do_tin_cay": 0.743,
+                "bbox": [
+                    194.1,
+                    135.7,
+                    285.5,
+                    239.7
+                ]
+            },
+            {
+                "ten": "Sofa",
+                "loai": "Sofa",
+                "do_tin_cay": 0.373,
+                "bbox": [
+                    80.9,
+                    252.5,
+                    428.6,
+                    369.4
+                ]
+            },
+            {
+                "ten": "Plant 2",
+                "loai": "Plant",
+                "do_tin_cay": 0.814,
+                "bbox": [
+                    372.4,
+                    172.8,
+                    499.6,
+                    364.1
+                ]
+            }
+        ]
+    },
+    {
+        "anh": "photo-1616594039964-ae9021a400a0.avif",
+        "phong": "phong_ngu",
+        "do_tin_cay_phong": 0.994,
+        "so_noi_that": 11,
+        "chi_tiet": {
+            "Plant": 1,
+            "Cabinet#Shelf": 1,
+            "Lamp": 3,
+            "Decoration": 2,
+            "Bed": 1,
+            "Chair#Stool": 1,
+            "Curtain": 2
+        },
+        "danh_sach": [
+            {
+                "ten": "Plant",
+                "loai": "Plant",
+                "do_tin_cay": 0.804,
+                "bbox": [
+                    0.0,
+                    260.2,
+                    32.9,
+                    307.5
+                ]
+            },
+            {
+                "ten": "Cabinet#Shelf",
+                "loai": "Cabinet#Shelf",
+                "do_tin_cay": 0.952,
+                "bbox": [
+                    0.5,
+                    296.0,
+                    76.0,
+                    386.6
+                ]
+            },
+            {
+                "ten": "Lamp 1",
+                "loai": "Lamp",
+                "do_tin_cay": 0.81,
+                "bbox": [
+                    18.4,
+                    224.8,
+                    60.0,
+                    298.5
+                ]
+            },
+            {
+                "ten": "Decoration 1",
+                "loai": "Decoration",
+                "do_tin_cay": 0.734,
+                "bbox": [
+                    100.6,
+                    124.0,
+                    162.2,
+                    218.3
+                ]
+            },
+            {
+                "ten": "Decoration 2",
+                "loai": "Decoration",
+                "do_tin_cay": 0.447,
+                "bbox": [
+                    175.7,
+                    129.4,
+                    230.4,
+                    217.8
+                ]
+            },
+            {
+                "ten": "Lamp 2",
+                "loai": "Lamp",
+                "do_tin_cay": 0.921,
+                "bbox": [
+                    217.8,
+                    53.9,
+                    316.9,
+                    184.5
+                ]
+            },
+            {
+                "ten": "Bed",
+                "loai": "Bed",
+                "do_tin_cay": 0.824,
+                "bbox": [
+                    84.2,
+                    228.8,
+                    451.0,
+                    434.6
+                ]
+            },
+            {
+                "ten": "Lamp 3",
+                "loai": "Lamp",
+                "do_tin_cay": 0.63,
+                "bbox": [
+                    291.2,
+                    219.4,
+                    321.1,
+                    277.6
+                ]
+            },
+            {
+                "ten": "Chair#Stool",
+                "loai": "Chair#Stool",
+                "do_tin_cay": 0.259,
+                "bbox": [
+                    293.0,
+                    335.6,
+                    440.6,
+                    447.5
+                ]
+            },
+            {
+                "ten": "Curtain 1",
+                "loai": "Curtain",
+                "do_tin_cay": 0.524,
+                "bbox": [
+                    328.1,
+                    97.6,
+                    442.7,
+                    346.4
+                ]
+            },
+            {
+                "ten": "Curtain 2",
+                "loai": "Curtain",
+                "do_tin_cay": 0.561,
+                "bbox": [
+                    473.9,
+                    89.0,
+                    499.8,
+                    359.2
+                ]
+            }
+        ]
+    },
+    {
+        "anh": "photo-1618221195710-dd6b41faaea6.avif",
+        "phong": "phong_khach",
+        "do_tin_cay_phong": 0.99,
+        "so_noi_that": 11,
+        "chi_tiet": {
+            "Door": 1,
+            "Home-appliance": 1,
+            "Plant": 5,
+            "Sofa": 4
+        },
+        "danh_sach": [
+            {
+                "ten": "Door",
+                "loai": "Door",
+                "do_tin_cay": 0.304,
+                "bbox": [
+                    0.0,
+                    97.6,
+                    7.6,
+                    205.6
+                ]
+            },
+            {
+                "ten": "Home-appliance",
+                "loai": "Home-appliance",
+                "do_tin_cay": 0.334,
+                "bbox": [
+                    34.3,
+                    82.5,
+                    83.1,
+                    199.7
+                ]
+            },
+            {
+                "ten": "Plant 1",
+                "loai": "Plant",
+                "do_tin_cay": 0.522,
+                "bbox": [
+                    95.0,
+                    139.9,
+                    132.1,
+                    170.3
+                ]
+            },
+            {
+                "ten": "Plant 2",
+                "loai": "Plant",
+                "do_tin_cay": 0.573,
+                "bbox": [
+                    131.3,
+                    121.8,
+                    164.6,
+                    152.7
+                ]
+            },
+            {
+                "ten": "Sofa 1",
+                "loai": "Sofa",
+                "do_tin_cay": 0.519,
+                "bbox": [
+                    130.2,
+                    145.4,
+                    228.5,
+                    218.1
+                ]
+            },
+            {
+                "ten": "Plant 3",
+                "loai": "Plant",
+                "do_tin_cay": 0.4,
+                "bbox": [
+                    218.8,
+                    151.9,
+                    234.5,
+                    194.5
+                ]
+            },
+            {
+                "ten": "Sofa 2",
+                "loai": "Sofa",
+                "do_tin_cay": 0.526,
+                "bbox": [
+                    188.1,
+                    187.2,
+                    315.0,
+                    237.5
+                ]
+            },
+            {
+                "ten": "Sofa 3",
+                "loai": "Sofa",
+                "do_tin_cay": 0.826,
+                "bbox": [
+                    233.9,
+                    147.0,
+                    345.6,
+                    209.6
+                ]
+            },
+            {
+                "ten": "Plant 4",
+                "loai": "Plant",
+                "do_tin_cay": 0.605,
+                "bbox": [
+                    383.6,
+                    120.9,
+                    412.0,
+                    175.4
+                ]
+            },
+            {
+                "ten": "Sofa 4",
+                "loai": "Sofa",
+                "do_tin_cay": 0.414,
+                "bbox": [
+                    384.2,
+                    167.0,
+                    467.4,
+                    239.5
+                ]
+            },
+            {
+                "ten": "Plant 5",
+                "loai": "Plant",
+                "do_tin_cay": 0.78,
+                "bbox": [
+                    454.1,
+                    94.3,
+                    500.0,
+                    233.9
+                ]
+            }
+        ]
+    },
+    {
+        "anh": "photo-1622372738946-62e02505feb3.avif",
+        "phong": "bep",
+        "do_tin_cay_phong": 0.733,
+        "so_noi_that": 5,
+        "chi_tiet": {
+            "Curtain": 1,
+            "Cabinet#Shelf": 1,
+            "Plant": 1,
+            "Table": 1,
+            "Chair#Stool": 1
+        },
+        "danh_sach": [
+            {
+                "ten": "Curtain",
+                "loai": "Curtain",
+                "do_tin_cay": 0.797,
+                "bbox": [
+                    0.5,
+                    0.0,
+                    89.9,
+                    427.1
+                ]
+            },
+            {
+                "ten": "Cabinet#Shelf",
+                "loai": "Cabinet#Shelf",
+                "do_tin_cay": 0.901,
+                "bbox": [
+                    106.4,
+                    91.1,
+                    233.9,
+                    409.6
+                ]
+            },
+            {
+                "ten": "Plant",
+                "loai": "Plant",
+                "do_tin_cay": 0.703,
+                "bbox": [
+                    277.1,
+                    178.7,
+                    356.0,
+                    300.4
+                ]
+            },
+            {
+                "ten": "Table",
+                "loai": "Table",
+                "do_tin_cay": 0.709,
+                "bbox": [
+                    201.4,
+                    291.3,
+                    468.0,
+                    488.0
+                ]
+            },
+            {
+                "ten": "Chair#Stool",
+                "loai": "Chair#Stool",
+                "do_tin_cay": 0.898,
+                "bbox": [
+                    336.3,
+                    326.2,
+                    454.3,
+                    529.2
+                ]
+            }
+        ]
+    },
+    {
+        "anh": "photo-1661107259637-4e1c55462428.avif",
+        "phong": "phong_tam",
+        "do_tin_cay_phong": 1.0,
+        "so_noi_that": 4,
+        "chi_tiet": {
+            "Chair#Stool": 1,
+            "Lamp": 1,
+            "Cabinet#Shelf": 1,
+            "Decoration": 1
+        },
+        "danh_sach": [
+            {
+                "ten": "Chair#Stool",
+                "loai": "Chair#Stool",
+                "do_tin_cay": 0.529,
+                "bbox": [
+                    174.5,
+                    469.7,
+                    244.5,
+                    556.4
+                ]
+            },
+            {
+                "ten": "Lamp",
+                "loai": "Lamp",
+                "do_tin_cay": 0.318,
+                "bbox": [
+                    278.1,
+                    126.1,
+                    326.4,
+                    342.2
+                ]
+            },
+            {
+                "ten": "Cabinet#Shelf",
+                "loai": "Cabinet#Shelf",
+                "do_tin_cay": 0.634,
+                "bbox": [
+                    246.8,
+                    391.9,
+                    500.0,
+                    745.4
+                ]
+            },
+            {
+                "ten": "Decoration",
+                "loai": "Decoration",
+                "do_tin_cay": 0.897,
+                "bbox": [
+                    369.2,
+                    24.8,
+                    498.2,
+                    328.1
+                ]
+            }
+        ]
+    },
+    {
+        "anh": "photo-1763485956310-55f3c0e822d5.avif",
+        "phong": "phong_tam",
+        "do_tin_cay_phong": 1.0,
+        "so_noi_that": 4,
+        "chi_tiet": {
+            "Decoration": 1,
+            "Door": 1,
+            "Chair#Stool": 1,
+            "Cabinet#Shelf": 1
+        },
+        "danh_sach": [
+            {
+                "ten": "Decoration",
+                "loai": "Decoration",
+                "do_tin_cay": 0.715,
+                "bbox": [
+                    30.9,
+                    181.8,
+                    141.6,
+                    426.7
+                ]
+            },
+            {
+                "ten": "Door",
+                "loai": "Door",
+                "do_tin_cay": 0.304,
+                "bbox": [
+                    30.8,
+                    182.3,
+                    141.5,
+                    425.0
+                ]
+            },
+            {
+                "ten": "Chair#Stool",
+                "loai": "Chair#Stool",
+                "do_tin_cay": 0.296,
+                "bbox": [
+                    266.0,
+                    544.9,
+                    347.6,
+                    675.0
+                ]
+            },
+            {
+                "ten": "Cabinet#Shelf",
+                "loai": "Cabinet#Shelf",
+                "do_tin_cay": 0.254,
+                "bbox": [
+                    248.8,
+                    0.0,
+                    500.0,
+                    699.2
+                ]
+            }
+        ]
+    },
+    {
+        "anh": "photo-1768487422639-7ba3900d0f02.avif",
+        "phong": "phong_khach",
+        "do_tin_cay_phong": 0.836,
+        "so_noi_that": 11,
+        "chi_tiet": {
+            "Cabinet#Shelf": 2,
+            "Lamp": 2,
+            "Decoration": 2,
+            "Bed": 1,
+            "Home-appliance": 1,
+            "Door": 1,
+            "Chair#Stool": 1,
+            "Sofa": 1
+        },
+        "danh_sach": [
+            {
+                "ten": "Cabinet#Shelf 1",
+                "loai": "Cabinet#Shelf",
+                "do_tin_cay": 0.851,
+                "bbox": [
+                    9.4,
+                    185.6,
+                    67.8,
+                    232.3
+                ]
+            },
+            {
+                "ten": "Lamp 1",
+                "loai": "Lamp",
+                "do_tin_cay": 0.302,
+                "bbox": [
+                    28.5,
+                    146.9,
+                    56.1,
+                    194.5
+                ]
+            },
+            {
+                "ten": "Decoration 1",
+                "loai": "Decoration",
+                "do_tin_cay": 0.561,
+                "bbox": [
+                    104.5,
+                    110.8,
+                    157.0,
+                    147.6
+                ]
+            },
+            {
+                "ten": "Bed",
+                "loai": "Bed",
+                "do_tin_cay": 0.589,
+                "bbox": [
+                    71.9,
+                    147.2,
+                    226.3,
+                    261.6
+                ]
+            },
+            {
+                "ten": "Lamp 2",
+                "loai": "Lamp",
+                "do_tin_cay": 0.261,
+                "bbox": [
+                    195.2,
+                    147.2,
+                    212.1,
+                    179.0
+                ]
+            },
+            {
+                "ten": "Cabinet#Shelf 2",
+                "loai": "Cabinet#Shelf",
+                "do_tin_cay": 0.679,
+                "bbox": [
+                    230.7,
+                    161.1,
+                    291.0,
+                    225.3
+                ]
+            },
+            {
+                "ten": "Home-appliance",
+                "loai": "Home-appliance",
+                "do_tin_cay": 0.887,
+                "bbox": [
+                    246.8,
+                    129.4,
+                    277.7,
+                    162.2
+                ]
+            },
+            {
+                "ten": "Door",
+                "loai": "Door",
+                "do_tin_cay": 0.722,
+                "bbox": [
+                    306.9,
+                    86.9,
+                    362.4,
+                    233.6
+                ]
+            },
+            {
+                "ten": "Decoration 2",
+                "loai": "Decoration",
+                "do_tin_cay": 0.866,
+                "bbox": [
+                    388.1,
+                    18.0,
+                    482.5,
+                    123.3
+                ]
+            },
+            {
+                "ten": "Chair#Stool",
+                "loai": "Chair#Stool",
+                "do_tin_cay": 0.287,
+                "bbox": [
+                    418.5,
+                    260.8,
+                    499.6,
+                    332.3
+                ]
+            },
+            {
+                "ten": "Sofa",
+                "loai": "Sofa",
+                "do_tin_cay": 0.466,
+                "bbox": [
+                    419.3,
+                    258.7,
+                    499.7,
+                    333.0
+                ]
+            }
+        ]
+    },
+    {
+        "anh": "photo-1770941633927-b7a15557e0e1.avif",
+        "phong": "phong_ngu",
+        "do_tin_cay_phong": 0.604,
+        "so_noi_that": 13,
+        "chi_tiet": {
+            "Sofa": 3,
+            "Decoration": 4,
+            "Lamp": 2,
+            "Table": 1,
+            "Curtain": 1,
+            "Bed": 1,
+            "Home-appliance": 1
+        },
+        "danh_sach": [
+            {
+                "ten": "Sofa 1",
+                "loai": "Sofa",
+                "do_tin_cay": 0.72,
+                "bbox": [
+                    0.0,
+                    256.9,
+                    120.4,
+                    332.9
+                ]
+            },
+            {
+                "ten": "Sofa 2",
+                "loai": "Sofa",
+                "do_tin_cay": 0.438,
+                "bbox": [
+                    11.6,
+                    194.2,
+                    121.6,
+                    271.8
+                ]
+            },
+            {
+                "ten": "Decoration 1",
+                "loai": "Decoration",
+                "do_tin_cay": 0.546,
+                "bbox": [
+                    88.8,
+                    133.3,
+                    106.7,
+                    164.5
+                ]
+            },
+            {
+                "ten": "Lamp 1",
+                "loai": "Lamp",
+                "do_tin_cay": 0.861,
+                "bbox": [
+                    58.8,
+                    0.0,
+                    164.0,
+                    46.2
+                ]
+            },
+            {
+                "ten": "Table",
+                "loai": "Table",
+                "do_tin_cay": 0.578,
+                "bbox": [
+                    124.0,
+                    217.4,
+                    163.9,
+                    263.6
+                ]
+            },
+            {
+                "ten": "Curtain",
+                "loai": "Curtain",
+                "do_tin_cay": 0.551,
+                "bbox": [
+                    123.4,
+                    87.0,
+                    237.6,
+                    223.0
+                ]
+            },
+            {
+                "ten": "Decoration 2",
+                "loai": "Decoration",
+                "do_tin_cay": 0.265,
+                "bbox": [
+                    235.4,
+                    134.8,
+                    267.0,
+                    162.7
+                ]
+            },
+            {
+                "ten": "Bed",
+                "loai": "Bed",
+                "do_tin_cay": 0.53,
+                "bbox": [
+                    317.4,
+                    154.9,
+                    498.6,
+                    329.8
+                ]
+            },
+            {
+                "ten": "Sofa 3",
+                "loai": "Sofa",
+                "do_tin_cay": 0.506,
+                "bbox": [
+                    320.1,
+                    155.4,
+                    500.0,
+                    329.0
+                ]
+            },
+            {
+                "ten": "Lamp 2",
+                "loai": "Lamp",
+                "do_tin_cay": 0.827,
+                "bbox": [
+                    399.8,
+                    159.4,
+                    421.9,
+                    192.7
+                ]
+            },
+            {
+                "ten": "Decoration 3",
+                "loai": "Decoration",
+                "do_tin_cay": 0.393,
+                "bbox": [
+                    414.4,
+                    90.8,
+                    465.4,
+                    178.4
+                ]
+            },
+            {
+                "ten": "Home-appliance",
+                "loai": "Home-appliance",
+                "do_tin_cay": 0.412,
+                "bbox": [
+                    490.0,
+                    100.7,
+                    500.0,
+                    157.6
+                ]
+            },
+            {
+                "ten": "Decoration 4",
+                "loai": "Decoration",
+                "do_tin_cay": 0.427,
+                "bbox": [
+                    490.7,
+                    99.6,
+                    499.5,
+                    159.1
+                ]
+            }
+        ]
+    },
+    {
+        "anh": "photo-1772567732969-c1506edf80a0.avif",
+        "phong": "bep",
+        "do_tin_cay_phong": 0.972,
+        "so_noi_that": 8,
+        "chi_tiet": {
+            "Cabinet#Shelf": 3,
+            "Plant": 1,
+            "Chair#Stool": 2,
+            "Table": 1,
+            "Door": 1
+        },
+        "danh_sach": [
+            {
+                "ten": "Cabinet#Shelf 1",
+                "loai": "Cabinet#Shelf",
+                "do_tin_cay": 0.278,
+                "bbox": [
+                    62.7,
+                    104.9,
+                    100.3,
+                    283.1
+                ]
+            },
+            {
+                "ten": "Cabinet#Shelf 2",
+                "loai": "Cabinet#Shelf",
+                "do_tin_cay": 0.274,
+                "bbox": [
+                    75.1,
+                    0.0,
+                    381.0,
+                    284.1
+                ]
+            },
+            {
+                "ten": "Plant",
+                "loai": "Plant",
+                "do_tin_cay": 0.796,
+                "bbox": [
+                    274.9,
+                    101.5,
+                    345.0,
+                    206.3
+                ]
+            },
+            {
+                "ten": "Chair#Stool 1",
+                "loai": "Chair#Stool",
+                "do_tin_cay": 0.712,
+                "bbox": [
+                    282.5,
+                    248.6,
+                    361.2,
+                    332.0
+                ]
+            },
+            {
+                "ten": "Table",
+                "loai": "Table",
+                "do_tin_cay": 0.493,
+                "bbox": [
+                    228.1,
+                    193.6,
+                    498.2,
+                    333.0
+                ]
+            },
+            {
+                "ten": "Cabinet#Shelf 3",
+                "loai": "Cabinet#Shelf",
+                "do_tin_cay": 0.331,
+                "bbox": [
+                    308.7,
+                    0.0,
+                    451.3,
+                    154.0
+                ]
+            },
+            {
+                "ten": "Chair#Stool 2",
+                "loai": "Chair#Stool",
+                "do_tin_cay": 0.692,
+                "bbox": [
+                    420.1,
+                    247.4,
+                    499.9,
+                    332.4
+                ]
+            },
+            {
+                "ten": "Door",
+                "loai": "Door",
+                "do_tin_cay": 0.362,
+                "bbox": [
+                    466.4,
+                    1.7,
+                    499.8,
+                    199.6
+                ]
+            }
+        ]
+    },
+    {
+        "anh": "photo-1778731525620-ae459167c176.avif",
+        "phong": "phong_ngu",
+        "do_tin_cay_phong": 0.996,
+        "so_noi_that": 5,
+        "chi_tiet": {
+            "Curtain": 4,
+            "Bed": 1
+        },
+        "danh_sach": [
+            {
+                "ten": "Curtain 1",
+                "loai": "Curtain",
+                "do_tin_cay": 0.675,
+                "bbox": [
+                    2.1,
+                    0.0,
+                    46.9,
+                    333.0
+                ]
+            },
+            {
+                "ten": "Curtain 2",
+                "loai": "Curtain",
+                "do_tin_cay": 0.267,
+                "bbox": [
+                    0.6,
+                    0.0,
+                    157.2,
+                    333.0
+                ]
+            },
+            {
+                "ten": "Curtain 3",
+                "loai": "Curtain",
+                "do_tin_cay": 0.414,
+                "bbox": [
+                    112.0,
+                    1.0,
+                    157.6,
+                    176.8
+                ]
+            },
+            {
+                "ten": "Bed",
+                "loai": "Bed",
+                "do_tin_cay": 0.641,
+                "bbox": [
+                    27.2,
+                    127.6,
+                    380.1,
+                    322.9
+                ]
+            },
+            {
+                "ten": "Curtain 4",
+                "loai": "Curtain",
+                "do_tin_cay": 0.387,
+                "bbox": [
+                    374.9,
+                    0.0,
+                    500.0,
+                    333.0
+                ]
+            }
+        ]
+    },
+    {
+        "anh": "photo-1781344334947-60c704bafd51.avif",
+        "phong": "phong_tam",
+        "do_tin_cay_phong": 1.0,
+        "so_noi_that": 5,
+        "chi_tiet": {
+            "Curtain": 1,
+            "Table": 1,
+            "Cabinet#Shelf": 1,
+            "Chair#Stool": 1,
+            "Door": 1
+        },
+        "danh_sach": [
+            {
+                "ten": "Curtain",
+                "loai": "Curtain",
+                "do_tin_cay": 0.506,
+                "bbox": [
+                    1.3,
+                    0.0,
+                    210.1,
+                    333.0
+                ]
+            },
+            {
+                "ten": "Table",
+                "loai": "Table",
+                "do_tin_cay": 0.603,
+                "bbox": [
+                    96.5,
+                    188.7,
+                    206.0,
+                    332.5
+                ]
+            },
+            {
+                "ten": "Cabinet#Shelf",
+                "loai": "Cabinet#Shelf",
+                "do_tin_cay": 0.423,
+                "bbox": [
+                    96.5,
+                    187.0,
+                    206.7,
+                    332.8
+                ]
+            },
+            {
+                "ten": "Chair#Stool",
+                "loai": "Chair#Stool",
+                "do_tin_cay": 0.483,
+                "bbox": [
+                    304.7,
+                    195.8,
+                    390.7,
+                    294.7
+                ]
+            },
+            {
+                "ten": "Door",
+                "loai": "Door",
+                "do_tin_cay": 0.584,
+                "bbox": [
+                    403.3,
+                    2.8,
+                    500.0,
+                    330.2
+                ]
+            }
+        ]
+    },
+    {
+        "anh": "photo-1784790601988-7915393bc5a1.avif",
+        "phong": "phong_khach",
+        "do_tin_cay_phong": 0.932,
+        "so_noi_that": 9,
+        "chi_tiet": {
+            "Curtain": 2,
+            "Lamp": 1,
+            "Sofa": 4,
+            "Decoration": 1,
+            "Door": 1
+        },
+        "danh_sach": [
+            {
+                "ten": "Curtain 1",
+                "loai": "Curtain",
+                "do_tin_cay": 0.609,
+                "bbox": [
+                    1.3,
+                    0.0,
+                    22.0,
+                    424.3
+                ]
+            },
+            {
+                "ten": "Lamp",
+                "loai": "Lamp",
+                "do_tin_cay": 0.686,
+                "bbox": [
+                    81.7,
+                    258.1,
+                    125.6,
+                    395.2
+                ]
+            },
+            {
+                "ten": "Sofa 1",
+                "loai": "Sofa",
+                "do_tin_cay": 0.634,
+                "bbox": [
+                    58.4,
+                    392.9,
+                    233.9,
+                    533.9
+                ]
+            },
+            {
+                "ten": "Sofa 2",
+                "loai": "Sofa",
+                "do_tin_cay": 0.502,
+                "bbox": [
+                    105.8,
+                    336.4,
+                    219.7,
+                    415.6
+                ]
+            },
+            {
+                "ten": "Curtain 2",
+                "loai": "Curtain",
+                "do_tin_cay": 0.668,
+                "bbox": [
+                    130.2,
+                    60.0,
+                    207.9,
+                    356.5
+                ]
+            },
+            {
+                "ten": "Sofa 3",
+                "loai": "Sofa",
+                "do_tin_cay": 0.703,
+                "bbox": [
+                    220.6,
+                    332.7,
+                    394.6,
+                    412.5
+                ]
+            },
+            {
+                "ten": "Decoration",
+                "loai": "Decoration",
+                "do_tin_cay": 0.817,
+                "bbox": [
+                    259.6,
+                    175.7,
+                    377.6,
+                    329.9
+                ]
+            },
+            {
+                "ten": "Sofa 4",
+                "loai": "Sofa",
+                "do_tin_cay": 0.523,
+                "bbox": [
+                    371.7,
+                    339.0,
+                    499.4,
+                    474.4
+                ]
+            },
+            {
+                "ten": "Door",
+                "loai": "Door",
+                "do_tin_cay": 0.854,
+                "bbox": [
+                    436.0,
+                    62.8,
+                    499.2,
+                    367.8
+                ]
+            }
+        ]
+    },
+    {
+        "anh": "photo-1786051376076-9ff627bcdcba.avif",
+        "phong": "phong_khach",
+        "do_tin_cay_phong": 0.998,
+        "so_noi_that": 8,
+        "chi_tiet": {
+            "Plant": 1,
+            "Sofa": 4,
+            "Decoration": 1,
+            "Table": 1,
+            "Lamp": 1
+        },
+        "danh_sach": [
+            {
+                "ten": "Plant",
+                "loai": "Plant",
+                "do_tin_cay": 0.458,
+                "bbox": [
+                    0.0,
+                    191.7,
+                    18.2,
+                    231.9
+                ]
+            },
+            {
+                "ten": "Sofa 1",
+                "loai": "Sofa",
+                "do_tin_cay": 0.323,
+                "bbox": [
+                    0.0,
+                    210.9,
+                    162.2,
+                    332.0
+                ]
+            },
+            {
+                "ten": "Sofa 2",
+                "loai": "Sofa",
+                "do_tin_cay": 0.527,
+                "bbox": [
+                    79.0,
+                    189.4,
+                    244.8,
+                    282.7
+                ]
+            },
+            {
+                "ten": "Decoration",
+                "loai": "Decoration",
+                "do_tin_cay": 0.568,
+                "bbox": [
+                    212.0,
+                    103.5,
+                    249.1,
+                    176.7
+                ]
+            },
+            {
+                "ten": "Table",
+                "loai": "Table",
+                "do_tin_cay": 0.704,
+                "bbox": [
+                    179.2,
+                    232.6,
+                    297.9,
+                    317.3
+                ]
+            },
+            {
+                "ten": "Lamp",
+                "loai": "Lamp",
+                "do_tin_cay": 0.728,
+                "bbox": [
+                    244.7,
+                    0.9,
+                    272.7,
+                    82.9
+                ]
+            },
+            {
+                "ten": "Sofa 3",
+                "loai": "Sofa",
+                "do_tin_cay": 0.736,
+                "bbox": [
+                    295.6,
+                    188.5,
+                    377.0,
+                    269.4
+                ]
+            },
+            {
+                "ten": "Sofa 4",
+                "loai": "Sofa",
+                "do_tin_cay": 0.476,
+                "bbox": [
+                    300.6,
+                    215.4,
+                    498.5,
+                    332.5
+                ]
+            }
+        ]
+    },
+    {
+        "anh": "premium_photo-1661902468735-eabf780f8ff6.avif",
+        "phong": "phong_tam",
+        "do_tin_cay_phong": 1.0,
+        "so_noi_that": 9,
+        "chi_tiet": {
+            "Decoration": 3,
+            "Table": 1,
+            "Plant": 1,
+            "Sofa": 1,
+            "Chair#Stool": 2,
+            "Door": 1
+        },
+        "danh_sach": [
+            {
+                "ten": "Decoration 1",
+                "loai": "Decoration",
+                "do_tin_cay": 0.665,
+                "bbox": [
+                    0.0,
+                    129.3,
+                    55.7,
+                    198.0
+                ]
+            },
+            {
+                "ten": "Table",
+                "loai": "Table",
+                "do_tin_cay": 0.418,
+                "bbox": [
+                    0.0,
+                    236.1,
+                    156.7,
+                    323.5
+                ]
+            },
+            {
+                "ten": "Decoration 2",
+                "loai": "Decoration",
+                "do_tin_cay": 0.257,
+                "bbox": [
+                    63.6,
+                    147.0,
+                    101.4,
+                    201.8
+                ]
+            },
+            {
+                "ten": "Plant",
+                "loai": "Plant",
+                "do_tin_cay": 0.413,
+                "bbox": [
+                    120.9,
+                    217.8,
+                    138.0,
+                    238.0
+                ]
+            },
+            {
+                "ten": "Sofa",
+                "loai": "Sofa",
+                "do_tin_cay": 0.372,
+                "bbox": [
+                    188.1,
+                    241.8,
+                    299.6,
+                    316.5
+                ]
+            },
+            {
+                "ten": "Chair#Stool 1",
+                "loai": "Chair#Stool",
+                "do_tin_cay": 0.461,
+                "bbox": [
+                    188.7,
+                    242.0,
+                    299.6,
+                    317.0
+                ]
+            },
+            {
+                "ten": "Decoration 3",
+                "loai": "Decoration",
+                "do_tin_cay": 0.308,
+                "bbox": [
+                    185.5,
+                    119.3,
+                    307.0,
+                    228.8
+                ]
+            },
+            {
+                "ten": "Chair#Stool 2",
+                "loai": "Chair#Stool",
+                "do_tin_cay": 0.34,
+                "bbox": [
+                    311.3,
+                    177.5,
+                    348.5,
+                    295.6
+                ]
+            },
+            {
+                "ten": "Door",
+                "loai": "Door",
+                "do_tin_cay": 0.573,
+                "bbox": [
+                    347.8,
+                    52.4,
+                    499.1,
+                    363.4
+                ]
+            }
+        ]
+    },
+    {
+        "anh": "premium_photo-1675537843200-78c1a0ea1736.avif",
+        "phong": "phong_ngu",
+        "do_tin_cay_phong": 0.982,
+        "so_noi_that": 8,
+        "chi_tiet": {
+            "Curtain": 2,
+            "Decoration": 1,
+            "Bed": 2,
+            "Lamp": 1,
+            "Plant": 1,
+            "Cabinet#Shelf": 1
+        },
+        "danh_sach": [
+            {
+                "ten": "Curtain 1",
+                "loai": "Curtain",
+                "do_tin_cay": 0.291,
+                "bbox": [
+                    11.4,
+                    0.0,
+                    55.3,
+                    750.0
+                ]
+            },
+            {
+                "ten": "Decoration",
+                "loai": "Decoration",
+                "do_tin_cay": 0.848,
+                "bbox": [
+                    60.8,
+                    50.0,
+                    184.2,
+                    254.0
+                ]
+            },
+            {
+                "ten": "Bed 1",
+                "loai": "Bed",
+                "do_tin_cay": 0.25,
+                "bbox": [
+                    14.9,
+                    343.1,
+                    460.8,
+                    550.4
+                ]
+            },
+            {
+                "ten": "Bed 2",
+                "loai": "Bed",
+                "do_tin_cay": 0.727,
+                "bbox": [
+                    15.2,
+                    339.7,
+                    482.1,
+                    747.4
+                ]
+            },
+            {
+                "ten": "Lamp",
+                "loai": "Lamp",
+                "do_tin_cay": 0.579,
+                "bbox": [
+                    227.4,
+                    267.6,
+                    285.7,
+                    317.0
+                ]
+            },
+            {
+                "ten": "Plant",
+                "loai": "Plant",
+                "do_tin_cay": 0.756,
+                "bbox": [
+                    304.8,
+                    406.1,
+                    357.3,
+                    485.4
+                ]
+            },
+            {
+                "ten": "Cabinet#Shelf",
+                "loai": "Cabinet#Shelf",
+                "do_tin_cay": 0.656,
+                "bbox": [
+                    351.9,
+                    472.2,
+                    402.1,
+                    504.1
+                ]
+            },
+            {
+                "ten": "Curtain 2",
+                "loai": "Curtain",
+                "do_tin_cay": 0.831,
+                "bbox": [
+                    423.1,
+                    0.5,
+                    500.0,
+                    604.3
+                ]
+            }
+        ]
+    },
+    {
+        "anh": "premium_photo-1675616575244-54ab4547a929.avif",
+        "phong": "phong_tam",
+        "do_tin_cay_phong": 1.0,
+        "so_noi_that": 3,
+        "chi_tiet": {
+            "Decoration": 1,
+            "Cabinet#Shelf": 1,
+            "Plant": 1
+        },
+        "danh_sach": [
+            {
+                "ten": "Decoration",
+                "loai": "Decoration",
+                "do_tin_cay": 0.656,
+                "bbox": [
+                    90.1,
+                    206.1,
+                    233.6,
+                    352.8
+                ]
+            },
+            {
+                "ten": "Cabinet#Shelf",
+                "loai": "Cabinet#Shelf",
+                "do_tin_cay": 0.658,
+                "bbox": [
+                    26.1,
+                    435.6,
+                    357.7,
+                    645.5
+                ]
+            },
+            {
+                "ten": "Plant",
+                "loai": "Plant",
+                "do_tin_cay": 0.374,
+                "bbox": [
+                    257.0,
+                    285.0,
+                    343.9,
+                    465.8
+                ]
+            }
+        ]
+    },
+    {
+        "anh": "premium_photo-1676968002767-1f6a09891350.avif",
+        "phong": "phong_khach",
+        "do_tin_cay_phong": 0.943,
+        "so_noi_that": 5,
+        "chi_tiet": {
+            "Plant": 2,
+            "Table": 1,
+            "Sofa": 1,
+            "Decoration": 1
+        },
+        "danh_sach": [
+            {
+                "ten": "Plant 1",
+                "loai": "Plant",
+                "do_tin_cay": 0.879,
+                "bbox": [
+                    126.6,
+                    452.9,
+                    173.3,
+                    506.4
+                ]
+            },
+            {
+                "ten": "Table",
+                "loai": "Table",
+                "do_tin_cay": 0.677,
+                "bbox": [
+                    93.2,
+                    482.5,
+                    233.2,
+                    603.3
+                ]
+            },
+            {
+                "ten": "Sofa",
+                "loai": "Sofa",
+                "do_tin_cay": 0.703,
+                "bbox": [
+                    56.8,
+                    357.9,
+                    416.3,
+                    558.6
+                ]
+            },
+            {
+                "ten": "Decoration",
+                "loai": "Decoration",
+                "do_tin_cay": 0.559,
+                "bbox": [
+                    382.3,
+                    229.3,
+                    410.9,
+                    328.6
+                ]
+            },
+            {
+                "ten": "Plant 2",
+                "loai": "Plant",
+                "do_tin_cay": 0.455,
+                "bbox": [
+                    426.7,
+                    247.6,
+                    499.5,
+                    378.6
+                ]
+            }
+        ]
+    },
+    {
+        "anh": "premium_photo-1678375722686-c7ea507c3003.avif",
+        "phong": "phong_khach",
+        "do_tin_cay_phong": 0.39,
+        "so_noi_that": 5,
+        "chi_tiet": {
+            "Lamp": 2,
+            "Plant": 2,
+            "Door": 1
+        },
+        "danh_sach": [
+            {
+                "ten": "Lamp 1",
+                "loai": "Lamp",
+                "do_tin_cay": 0.299,
+                "bbox": [
+                    0.0,
+                    33.4,
+                    110.7,
+                    147.4
+                ]
+            },
+            {
+                "ten": "Plant 1",
+                "loai": "Plant",
+                "do_tin_cay": 0.573,
+                "bbox": [
+                    45.4,
+                    265.8,
+                    156.6,
+                    408.3
+                ]
+            },
+            {
+                "ten": "Lamp 2",
+                "loai": "Lamp",
+                "do_tin_cay": 0.71,
+                "bbox": [
+                    255.3,
+                    0.3,
+                    323.4,
+                    75.6
+                ]
+            },
+            {
+                "ten": "Plant 2",
+                "loai": "Plant",
+                "do_tin_cay": 0.658,
+                "bbox": [
+                    295.7,
+                    302.0,
+                    484.8,
+                    514.2
+                ]
+            },
+            {
+                "ten": "Door",
+                "loai": "Door",
+                "do_tin_cay": 0.728,
+                "bbox": [
+                    410.2,
+                    27.1,
+                    500.0,
+                    523.9
+                ]
+            }
+        ]
+    },
+    {
+        "anh": "premium_photo-1680382578857-c331ead9ed51.avif",
+        "phong": "bep",
+        "do_tin_cay_phong": 0.927,
+        "so_noi_that": 7,
+        "chi_tiet": {
+            "Door": 2,
+            "Plant": 1,
+            "Chair#Stool": 2,
+            "Table": 1,
+            "Cabinet#Shelf": 1
+        },
+        "danh_sach": [
+            {
+                "ten": "Door 1",
+                "loai": "Door",
+                "do_tin_cay": 0.318,
+                "bbox": [
+                    0.0,
+                    0.0,
+                    10.8,
+                    177.3
+                ]
+            },
+            {
+                "ten": "Plant",
+                "loai": "Plant",
+                "do_tin_cay": 0.861,
+                "bbox": [
+                    15.7,
+                    150.4,
+                    61.6,
+                    211.3
+                ]
+            },
+            {
+                "ten": "Door 2",
+                "loai": "Door",
+                "do_tin_cay": 0.664,
+                "bbox": [
+                    59.0,
+                    72.6,
+                    134.3,
+                    212.3
+                ]
+            },
+            {
+                "ten": "Chair#Stool 1",
+                "loai": "Chair#Stool",
+                "do_tin_cay": 0.355,
+                "bbox": [
+                    221.0,
+                    179.4,
+                    260.9,
+                    254.6
+                ]
+            },
+            {
+                "ten": "Table",
+                "loai": "Table",
+                "do_tin_cay": 0.76,
+                "bbox": [
+                    185.0,
+                    156.4,
+                    362.4,
+                    259.0
+                ]
+            },
+            {
+                "ten": "Chair#Stool 2",
+                "loai": "Chair#Stool",
+                "do_tin_cay": 0.452,
+                "bbox": [
+                    295.8,
+                    180.5,
+                    335.8,
+                    255.2
+                ]
+            },
+            {
+                "ten": "Cabinet#Shelf",
+                "loai": "Cabinet#Shelf",
+                "do_tin_cay": 0.429,
+                "bbox": [
+                    411.8,
+                    148.2,
+                    499.2,
+                    242.2
+                ]
+            }
+        ]
+    }
+]

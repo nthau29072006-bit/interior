@@ -1,0 +1,18 @@
+{
+    "image_id": "pexels-quang-nguyen-vinh-222549-6876823",
+    "input_image": "dataset\\test_images\\pexels-quang-nguyen-vinh-222549-6876823.jpg",
+    "model": "depth-anything/Depth-Anything-V2-Small-hf",
+    "depth_type": "relative",
+    "width": 5764,
+    "height": 3843,
+    "depth_map_shape": [
+        3843,
+        5764
+    ],
+    "depth_map_path": "results\\pexels-quang-nguyen-vinh-222549-6876823_depth.npy",
+    "depth_visual_path": "results\\pexels-quang-nguyen-vinh-222549-6876823_depth.png",
+    "depth_min": 0.48784083127975464,
+    "depth_max": 8.024676322937012,
+    "processing_time_seconds": 9.05,
+    "status": "success"
+}

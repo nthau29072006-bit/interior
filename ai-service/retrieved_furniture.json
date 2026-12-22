@@ -1,0 +1,31 @@
+[
+  {
+    "category": "coffee_table",
+    "rank": 1,
+    "final_score": 0.920221,
+    "clip_score": 0.880221,
+    "bonus_score": 0.04,
+    "item": {
+      "id": 1,
+      "name": "Oak Coffee Table",
+      "category": "coffee_table",
+      "style": "Minimalist",
+      "color": "wood",
+      "price_vnd": 2500000
+    }
+  },
+  {
+    "category": "floor_lamp",
+    "rank": 1,
+    "final_score": 0.936703,
+    "clip_score": 0.896703,
+    "bonus_score": 0.04,
+    "item": {
+      "id": 2,
+      "name": "White Floor Lamp",
+      "category": "floor_lamp",
+      "style": "Minimalist",
+      "color": "white"
+    }
+  }
+]

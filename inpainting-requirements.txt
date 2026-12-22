@@ -1,0 +1,4 @@
+# Optional AI inpainting backend. Install after the main project dependencies.
+# --no-deps avoids simple-lama-inpainting's NumPy<2 pin, which conflicts with pandas 3.x.
+--no-deps
+simple-lama-inpainting==0.1.2

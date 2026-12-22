@@ -1,0 +1,51 @@
+Product_id,Name,Category,Price_vnd,image_path,product_url,Width(cm),Height(cm),diameter(cm),Depth/length(cm),style
+P01,Cây đèn trang trí | HEIMDAL (JYSK),lamp,999000,raw_pictures/decor_1.webp,https://jysk.vn/cay-den-trang-tri-heimdal-kim-loai-nhua-den-c80cm-128led,,80.0,,,Minimalist
+P02,Cây trang trí | KVASER (JYSK),decor,249000,raw_pictures/decor_2.webp,https://jysk.vn/cay-trang-tri-kvaser-nhua-pe-soi-gai-xanh-la-o14xc36cm,,36.0,14.0,,Scandinavian
+P03,Vòng quấn trang trí | DIOPTAS (JYSK),decor,599000,raw_pictures/decor_3.webp,https://jysk.vn/vong-quan-trang-tri-dioptas-nhua-mau-vang-o30xc9cm,,9.0,30.0,,Scandinavian
+P04,Giỏ đa năng | GUSTAV (JYSK),decor,249000,raw_pictures/decor_4.jpg,https://jysk.vn/gio-da-nang-gustav-soi-coi-mau-tu-nhien-r26xd18xc13cm,26.0,13.0,,18.0,Scandinavian
+P05,Cây treo quần áo | FELSTED (JYSK),decor,999000,raw_pictures/decor_5.webp,https://jysk.vn/cay-treo-quan-ao-felsted-tre-mau-tu-nhien-r57xs57xc160cm,57.0,160.0,,57.0,Minimalist
+P06,Đèn bàn | JOACHIM (JYSK),lamp,1990000,raw_pictures/lighting_1.webp,https://jysk.vn/den-ban-joachim-gom-be-den-o27xc54cm,,54.0,27.0,,Scandinavian
+P07,Đèn bàn | LIAM (JYSK),lamp,999000,raw_pictures/lighting_2.webp,https://jysk.vn/den-ban-liam-thep-mau-khaki-o21xc21cm,,21.0,21.0,,Noel
+P08,Ghế bành | STADIL (JYSK),sofa,7900000,raw_pictures/sofa_1.jpg,https://jysk.vn/ghe-banh-stadil-vai-polyester-be-r86xs77xc78cm,86.0,78.0,,77.0,Scandinavian
+P09,Ghế bành | ANDRUP (JYSK),sofa,7900000,raw_pictures/sofa_2.jpg,https://jysk.vn/ghe-banh-andrup-vai-polyester-nau-r74xs73xc75cm,74.0,75.0,,73.0,Minimalist
+P10,Đèn bàn | HANNIBAL (JYSK),lamp,899000,raw_pictures/lighting_3.webp,https://jysk.vn/den-ban-hannibal-tre-kim-loai-nau-o19xc25cm,,25.0,19.0,,Scandinavian
+P11,Đèn bàn | HJARNE (JYSK),lamp,1190000,raw_pictures/lighting_4.webp,https://jysk.vn/den-ban-hjarne-thuy-tinh-xanh-nhat-o16xc18cm,,18.0,16.0,,Scandinavian
+P12,Ghế bàn ăn | ADSLEV (JYSK),chair,1990000,raw_pictures/chair_1.jpg,https://jysk.vn/ghe-ban-an-adslev-vai-polyester-xam-r59xs59xc79cm,59.0,78.5,,58.5,Scandinavian
+P13,Ghế bàn ăn | KOKKEDAL (JYSK),chair,1990000,raw_pictures/chair_2.jpg,https://jysk.vn/ghe-ban-an-kokkedal-kim-loai-vai-polyester-xam-soi-r52xs53xc82cm,52.0,84.0,,54.0,Minimalist
+P14,Ghế bàn ăn | PURHUS (JYSK),chair,2490000,raw_pictures/chair_3.webp,https://jysk.vn/ghe-ban-an-purhus-kim-loai-vai-polyester-xam-den-r59xs58xc84cm,59.0,84.0,,58.0,Minimalist
+P15,Ghế bàn ăn | SOTTRUP (JYSK),chair,2990000,raw_pictures/chair_4.webp,https://jysk.vn/ghe-ban-an-sottrup-vai-polyester-kim-loai-be-den-r56-5xs60xc82-5cm,56.5,82.5,,60.0,Scandinavian
+P16,Bàn cafe | RAVNSBJERG (JYSK),coffee_table,3990000,raw_pictures/table_1.jpg,https://jysk.vn/ban-cafe-ravnsbjerg-go-cong-nghiep-mau-tu-nhien-r90xs90xc35cm,90.0,35.0,,,Minimalist
+P17,Bàn cafe | DOKKEDAL (JYSK),coffee_table,2990000,raw_pictures/table_2.jpg,https://jysk.vn/ban-cafe-dokkedal-kim-loai-go-cong-nghiep-xam-den-r75xd115xc45cm,75.0,45.0,,115.0,Minimalist
+P18,Bàn cafe | KLARSKOV (JYSK),coffee_table,6900000,raw_pictures/table_3.webp,https://jysk.vn/ban-cafe-klarskov-go-cong-nghiep-mau-soi-r60xd110xc45cm,60.0,45.0,,110.0,Minimalist
+P19,Bàn cafe | LISBJERG (JYSK),coffee_table,3990000,raw_pictures/table_4.webp,https://jysk.vn/ban-cafe-lisbjerg-go-cong-nghiep-mau-soi-r60xd107xc45cm,60.0,45.0,,107.0,Minimalist
+P20,Bàn cafe | AABENRAA (JYSK),coffee_table,4490000,raw_pictures/table_5.webp,https://jysk.vn/ban-cafe-aabenraa-kim-loai-go-cong-nghiep-mau-soi-den-r60xd110xc45-47cm,60.0,47.0,,110.0,Minimalist
+P21,Bàn cafe | NIELSHAVE (JYSK),coffee_table,2490000,raw_pictures/table_6.webp,https://jysk.vn/ban-cafe-nielshave-go-cong-nghiep-van-da-cam-thach-o70xc45cm,70.0,45.0,,,Minimalist
+P22,Bàn cafe | VEDDE (JYSK),coffee_table,2990000,raw_pictures/table_7.webp,https://jysk.vn/ban-cafe-vedde-go-cong-nghiep-mau-soi-dam-r60xd110xc45cm,110.0,45.0,,60.0,Minimalist
+P23,Bàn cafe | LUNDEBORG (JYSK),coffee_table,2990000,raw_pictures/table_8.jpg,https://jysk.vn/ban-cafe-lundeborg-go-cong-nghiep-mau-da-cam-thach-r67xd84xc42cm,68.0,42.0,,85.0,Minimalist
+P24,Bàn cafe | LYNGVIG (JYSK),coffee_table,5900000,raw_pictures/table_9.jpg,https://jysk.vn/ban-cafe-lyngvig-go-cong-nghiep-mau-soi-r60xd110xc45cm,60.0,45.0,,110.0,Minimalist
+P25,Bàn cafe | LYDUM (JYSK),coffee_table,5900000,raw_pictures/table_10.jpg,https://jysk.vn/ban-cafe-lydum-xi-mang-be-xam-o60xc40cm,,40.0,60.0,,Minimalist
+P26,Tranh bình hoa W FLOW,decor,1580000,raw_pictures/decor_6.jpg,https://nhaxinh.com/san-pham/tranh-binh-hoa-w-flow/,60.0,60.0,,,Noel
+P27,Tranh chép sơn dầu SAVIO,decor,10340000,raw_pictures/decor_7.jpg,https://nhaxinh.com/san-pham/tranh-chep-son-dau-savio/,198.0,158.0,,,Classic Luxury
+P28,Tranh con chim 2As,decor,4700000,raw_pictures/decor_8.jpg,https://nhaxinh.com/san-pham/tranh-con-chim-2as-60x90-158961c/,60.0,90.0,,3.0,Minimalist
+P29,Tranh nghệ thuật graffiti,decor,12280000,raw_pictures/decor_9.jpg,https://nhaxinh.com/san-pham/tranh-boy-drawing-on/,102.0,102.0,,,Noel
+P30,Tranh sơn dầu kiến trúc,decor,6100001,raw_pictures/decor_10.jpg,https://nhaxinh.com/san-pham/tranh-son-dau-kien-truc-ivoirble-156520c/,90.0,90.0,,3.0,Minimalist
+P31,Chim hạt trang trí,decor,10080000,raw_pictures/decor_11.jpg,https://nhaxinh.com/san-pham/chim-hac-trang-tri/,,66.0,,,Classic Luxury
+P32,Đồ trang trí mặt người chân kim loại vàng,decor,1940000,raw_pictures/decor_12.jpg,https://nhaxinh.com/san-pham/do-trang-tri-mat-nguoi-chan-kim-loai-vang-27331j/,10.0,28.0,,15.0,Classic Luxury
+P33,Tường đầu BUDDHA S,decor,1400000,raw_pictures/decor_13.jpg,https://nhaxinh.com/san-pham/tuong-dau-buddha-s/,19.5,31.0,,20.5,Noel
+P34,Nấm trang trí Champignon Dore Pm 158468C,decor,710001,raw_pictures/decor_14.jpg,https://nhaxinh.com/san-pham/den-ban-champignon-dore/,,38.0,,,Scandinavian
+P35,Quả Địa Cầu Trắng / Vàng Lớn,decor,4690000,raw_pictures/decor_15.jpg,https://nhaxinh.com/san-pham/qua-dia-cau-trang-vang-lon-15726j/,31.5,47.5,,25.5,Minimalist
+P36,Tủ tivi hà nội 2 cửa lùa,storage,16900001,raw_pictures/storage_1.webp,https://nhaxinh.com/san-pham/tu-tivi-ha-noi/,160.0,55.0,,55.0,Minimalist
+P37,Tủ tivi roma,storage,7500001,raw_pictures/storage_2.webp,https://nhaxinh.com/san-pham/tu-tivi-roma/,150.0,45.0,,45.0,Minimalist
+P38,Tủ tivi VICTORIA II,storage,36500000,raw_pictures/storage_3.webp,https://nhaxinh.com/san-pham/tu-tivi-victoria-ii/,180.0,46.0,,44.5,Scandinavian
+P39,Kệ tivi KH AT,storage,37990000,raw_pictures/storage_4.jpg,https://nhaxinh.com/san-pham/ke-tivi-kh-at/,198.0,65.0,,50.0,Classic Luxury
+P40,Tủ tivi Maxine,storage,28830000,raw_pictures/storage_5.jpg,https://nhaxinh.com/san-pham/tu-tivi-maxine/,180.0,60.0,,45.0,Modern
+P41,Cây thông noel,decor,2990000,raw_pictures/decor_16.jpg,https://jysk.vn/cay-thong-noel-nidud-nhua-kim-loai-xanh-la-o124xc210cm,,210.0,124.0,,Scandinavian
+P42,Cây đèn trang trí,decor,1990000,raw_pictures/decor_17.webp,https://jysk.vn/cay-den-trang-tri-sodalit-dong-nhua-den-c150cm-450led,,150.0,,,Minimalist
+P43,Thần lùn giáng sinh,decor,449000,raw_pictures/decor_18.jpg,https://jysk.vn/than-lun-giang-sinh-glaser-vai-polyester-xam-c115cm,,115.0,,,Scandinavian
+P44,Ông già noel,decor,1990000,raw_pictures/decor_19.webp,https://jysk.vn/ong-gia-noel-hornsten-polyethylene-polyester-nhieu-mau-r44xd25xc80cm,44.0,80.0,,25.0,Noel
+P45,Thần lùn giáng sinh (đỏ/xanh),decor,649000,raw_pictures/decor_20.webp,https://jysk.vn/than-lun-giang-sinh-kulde-vai-polyester-do-xanh-la-r22xd12xc60-80cm,22.0,80.0,,12.0,Noel
+P46,Chậu cây thông noel nhỏ,decor,349000,raw_pictures/decor_21.webp,https://jysk.vn/cay-thong-noel-muninn-xi-mang-sat-xanh-la-nau-o13xc48cm,,48.0,13.0,,Scandinavian
+P47,Cây thông noel,decor,1190000,raw_pictures/decor_22.webp,https://jysk.vn/cay-thong-noel-fenrir-nhua-pe-soi-gai-xanh-la-o35xc90cm,,90.0,35.0,,Scandinavian
+P48,Cây trang trí,decor,899000,raw_pictures/decor_23.webp,https://jysk.vn/cay-trang-tri-grendal-nhua-xanh-la-o32xc70cm-40led,,70.0,32.0,,Scandinavian
+P49,Cây trang trí,decor,999000,raw_pictures/decor_24.webp,https://jysk.vn/cay-trang-tri-grane-xanh-kem-den-led-c65cm,,65.0,,,Noel
+P50,Vòng quấn trang trí,decor,599000,raw_pictures/decor_25.webp,https://jysk.vn/vong-quan-trang-tri-fenris-nhua-xanh-la-o40xc7cm,,7.0,40.0,,Noel

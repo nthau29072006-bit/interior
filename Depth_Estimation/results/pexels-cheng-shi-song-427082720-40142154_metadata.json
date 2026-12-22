@@ -1,0 +1,18 @@
+{
+    "image_id": "pexels-cheng-shi-song-427082720-40142154",
+    "input_image": "dataset\\test_images\\pexels-cheng-shi-song-427082720-40142154.jpg",
+    "model": "depth-anything/Depth-Anything-V2-Small-hf",
+    "depth_type": "relative",
+    "width": 4032,
+    "height": 6048,
+    "depth_map_shape": [
+        6048,
+        4032
+    ],
+    "depth_map_path": "results\\pexels-cheng-shi-song-427082720-40142154_depth.npy",
+    "depth_visual_path": "results\\pexels-cheng-shi-song-427082720-40142154_depth.png",
+    "depth_min": 0.028786899521946907,
+    "depth_max": 8.97800064086914,
+    "processing_time_seconds": 8.672,
+    "status": "success"
+}

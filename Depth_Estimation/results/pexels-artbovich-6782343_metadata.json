@@ -1,0 +1,18 @@
+{
+    "image_id": "pexels-artbovich-6782343",
+    "input_image": "dataset\\test_images\\pexels-artbovich-6782343.jpg",
+    "model": "depth-anything/Depth-Anything-V2-Small-hf",
+    "depth_type": "relative",
+    "width": 4912,
+    "height": 6617,
+    "depth_map_shape": [
+        6617,
+        4912
+    ],
+    "depth_map_path": "results\\pexels-artbovich-6782343_depth.npy",
+    "depth_visual_path": "results\\pexels-artbovich-6782343_depth.png",
+    "depth_min": 0.3413172960281372,
+    "depth_max": 7.1279072761535645,
+    "processing_time_seconds": 8.933,
+    "status": "success"
+}
