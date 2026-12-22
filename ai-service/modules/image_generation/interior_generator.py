@@ -26,8 +26,54 @@ _TRIPOSR_WORKER = _MODULE_DIR / "triposr_worker.py"
 _MODEL_CACHE_ROOT = _ROOT_DIR / "output" / "3d_models"
 
 _TABLE_KEYWORDS = ("table", "desk", "island", "counter", "ban")
-_NON_DIRECTIONAL_CATEGORIES = {"decor", "lamp"}
-_SURFACE_CATEGORIES = {"coffee_table", "table"}
+_SOFA_KEYWORDS = ("sofa", "couch", "armchair")
+_STORAGE_KEYWORDS = ("cabinet", "shelf", "storage", "tv_stand", "wardrobe", "tu", "ke")
+_CHAIR_KEYWORDS = ("chair", "stool", "ghe")
+_NON_DIRECTIONAL_CATEGORIES: set[str] = set()
+_SURFACE_CATEGORIES = {"coffee_table", "table", "storage"}
+
+# Logical target anchor role priority for every furniture category in the catalog
+_ANCHOR_PRIORITY_BY_CATEGORY: dict[str, tuple[str, ...]] = {
+    "chair": ("table", "sofa", "storage"),
+    "sofa": ("table", "storage", "chair"),
+    "coffee_table": ("sofa", "chair", "storage"),
+    "table": ("sofa", "chair", "storage"),
+    "storage": ("sofa", "table", "chair"),
+    "lamp": ("table", "sofa", "chair"),
+    "decor": ("sofa", "chair", "table"),
+}
+
+
+def _object_role(obj: dict[str, Any]) -> str:
+    label = f"{obj.get('loai', '')} {obj.get('ten', '')}".lower()
+    if any(k in label for k in _TABLE_KEYWORDS):
+        return "table"
+    if any(k in label for k in _SOFA_KEYWORDS):
+        return "sofa"
+    if any(k in label for k in _STORAGE_KEYWORDS):
+        return "storage"
+    if any(k in label for k in _CHAIR_KEYWORDS):
+        return "chair"
+    return "other"
+
+
+def _is_object_removed(obj: dict[str, Any], removal_mask: np.ndarray | None) -> bool:
+    if removal_mask is None or not obj.get("mask_path"):
+        return False
+    mp = Path(obj["mask_path"])
+    if not mp.is_file():
+        mp = _ROOT_DIR / "output" / obj["mask_path"]
+    if not mp.is_file():
+        return False
+    try:
+        tm = np.asarray(Image.open(mp).convert("L"), dtype=np.uint8)
+    except Exception:
+        return False
+    if tm.shape != removal_mask.shape:
+        tm = cv2.resize(tm, (removal_mask.shape[1], removal_mask.shape[0]), interpolation=cv2.INTER_NEAREST)
+    t_area = int(np.count_nonzero(tm > 127))
+    ov = int(np.count_nonzero((tm > 127) & (removal_mask > 0)))
+    return t_area > 0 and (ov / t_area) > 0.55
 
 
 def _release_generation_pipeline() -> None:
@@ -146,94 +192,119 @@ def detect_focal_points(
     placement_masks: list[dict[str, Any]] | None = None,
     detected_objects: list[dict[str, Any]] | None = None,
     removal_mask: np.ndarray | None = None,
+    category: str = "chair",
 ) -> list[dict[str, Any]]:
-    """Auto-detect logical table/island anchor points for chair orientation.
+    """Auto-detect logical room anchor points for ANY furniture category.
 
-    Priority:
-      1. Preserved table/desk/island detections from Step 1 (tabletop centroid).
-      2. Clustered placement bboxes (distinguishing linear counter rows from radial table groups).
+    Each category looks for its natural semantic partner among preserved Step 1 objects:
+      - chair        -> table/island -> sofa -> storage
+      - sofa         -> coffee table -> TV stand/storage -> chair
+      - coffee_table -> sofa -> chair -> TV stand/storage (aligns long axis parallel to sofa!)
+      - storage      -> sofa -> table -> chair (faces drawers/doors toward seating!)
+      - lamp / decor -> table / sofa / chair / room center
+    Falls back to inferred clusters (chairs) or room center.
     """
     width, height = image_size
-    anchors: list[dict[str, Any]] = []
+    cat = (category or "chair").lower()
+    priority = _ANCHOR_PRIORITY_BY_CATEGORY.get(cat, ("table", "sofa", "storage", "chair"))
 
-    # 1. Check Step 1 detected table objects that were NOT erased
+    preserved_by_role: dict[str, list[dict[str, Any]]] = {
+        "table": [], "sofa": [], "storage": [], "chair": [], "other": []
+    }
     for obj in detected_objects or []:
-        if not _is_table_object(obj):
-            continue
         bbox = obj.get("bbox")
         if not bbox or len(bbox) != 4:
             continue
         x1, y1, x2, y2 = [float(v) for v in bbox]
         if x2 <= x1 or y2 <= y1:
             continue
-        # If removal_mask is supplied, skip tables that were themselves removed
-        if removal_mask is not None and obj.get("mask_path"):
-            mp = Path(obj["mask_path"])
-            if not mp.is_file():
-                mp = _ROOT_DIR / "output" / obj["mask_path"]
-            if mp.is_file():
-                tm = cv2.imread(str(mp), cv2.IMREAD_GRAYSCALE)
-                if tm is not None:
-                    if tm.shape != removal_mask.shape:
-                        tm = cv2.resize(tm, (removal_mask.shape[1], removal_mask.shape[0]), interpolation=cv2.INTER_NEAREST)
-                    t_area = int(np.count_nonzero(tm > 127))
-                    ov = int(np.count_nonzero((tm > 127) & (removal_mask > 0)))
-                    if t_area > 0 and (ov / t_area) > 0.55:
-                        continue
-        # Aim at the tabletop surface center (upper ~35% of table bbox)
-        anchors.append({
+        if _is_object_removed(obj, removal_mask):
+            continue
+        role = _object_role(obj)
+        # Aim near the functional center of the anchor object
+        if role == "table":
+            ay = y1 + (y2 - y1) * 0.38
+        elif role == "storage":
+            ay = y1 + (y2 - y1) * 0.55
+        else:
+            ay = y1 + (y2 - y1) * 0.50
+        preserved_by_role[role].append({
             "x": round((x1 + x2) * 0.5, 1),
-            "y": round(y1 + (y2 - y1) * 0.35, 1),
-            "source": f"detected:{obj.get('ten', 'Table')}",
+            "y": round(ay, 1),
+            "source": f"detected:{obj.get('ten', role.title())}",
+            "role": role,
             "mode": "point",
             "bbox": [x1, y1, x2, y2],
         })
 
-    if anchors:
-        return anchors
+    # Collect preserved anchors in priority order. For chairs, stick strictly to
+    # tables if present; for non-chairs, pick the highest-priority role that exists
+    # AND merge secondary roles only when no closer primary exists? Actually gathering
+    # all roles from the FIRST non-empty role is super clean & predictable, EXCEPT for
+    # coffee_table when a room has both a Sofa (living area) and a lone Chair (dining area)!
+    if cat in {"coffee_table", "table"}:
+        # Coffee tables next to sofas face the sofa; dining tables next to chairs face their chairs
+        combined = preserved_by_role["sofa"] + preserved_by_role["chair"]
+        if combined:
+            return combined
+        if preserved_by_role["storage"]:
+            return preserved_by_role["storage"]
+    else:
+        for role in priority:
+            if preserved_by_role[role]:
+                return preserved_by_role[role]
 
-    # 2. Fallback: infer logical anchors from clusters of placement boxes
-    boxes = [
-        [float(v) for v in p["bbox"]]
-        for p in (placement_masks or [])
-        if p.get("bbox") and len(p["bbox"]) == 4
-    ]
-    for gi, group in enumerate(_cluster_bboxes(boxes, width), start=1):
-        gx1 = min(b[0] for b in group)
-        gy1 = min(b[1] for b in group)
-        gx2 = max(b[2] for b in group)
-        gy2 = max(b[3] for b in group)
-        gcx = (gx1 + gx2) * 0.5
-        gh = max(gy2 - gy1, 1.0)
-        bottoms = [b[3] for b in group]
-        y2_spread = (max(bottoms) - min(bottoms)) if len(bottoms) > 1 else 0.0
-        avg_h = float(np.mean([b[3] - b[1] for b in group]))
-        avg_w = float(np.mean([b[2] - b[0] for b in group]))
-        is_linear_row = (
-            len(group) >= 2
-            and y2_spread < avg_h * 0.10
-            and (avg_h / max(avg_w, 1.0)) > 1.35
-        )
-        if is_linear_row:
-            # Bar stools aligned straight in front of a counter/island face directly away (180 deg)
-            anchors.append({
-                "x": round(gcx, 1),
-                "y": round(max(0.0, gy1 - gh * 0.18), 1),
-                "source": f"inferred_counter_{gi}",
-                "mode": "line",
-                "bbox": [gx1, gy1, gx2, gy2],
-            })
-        else:
-            # Chairs clustered around a dining table face toward the table center just above their seats
-            anchors.append({
-                "x": round(gcx, 1),
-                "y": round(gy1 + gh * 0.25, 1),
-                "source": f"inferred_table_{gi}",
-                "mode": "point",
-                "bbox": [gx1, gy1, gx2, gy2],
-            })
+    # Special fallback for chairs: infer counter rows vs radial dining table clusters
+    if cat == "chair":
+        boxes = [
+            [float(v) for v in p["bbox"]]
+            for p in (placement_masks or [])
+            if p.get("bbox") and len(p["bbox"]) == 4
+        ]
+        anchors: list[dict[str, Any]] = []
+        for gi, group in enumerate(_cluster_bboxes(boxes, width), start=1):
+            gx1 = min(b[0] for b in group)
+            gy1 = min(b[1] for b in group)
+            gx2 = max(b[2] for b in group)
+            gy2 = max(b[3] for b in group)
+            gcx = (gx1 + gx2) * 0.5
+            gh = max(gy2 - gy1, 1.0)
+            bottoms = [b[3] for b in group]
+            y2_spread = (max(bottoms) - min(bottoms)) if len(bottoms) > 1 else 0.0
+            avg_h = float(np.mean([b[3] - b[1] for b in group]))
+            avg_w = float(np.mean([b[2] - b[0] for b in group]))
+            is_linear_row = (
+                len(group) >= 2
+                and y2_spread < avg_h * 0.10
+                and (avg_h / max(avg_w, 1.0)) > 1.35
+            )
+            if is_linear_row:
+                anchors.append({
+                    "x": round(gcx, 1),
+                    "y": round(max(0.0, gy1 - gh * 0.18), 1),
+                    "source": f"inferred_counter_{gi}",
+                    "mode": "line",
+                    "bbox": [gx1, gy1, gx2, gy2],
+                })
+            else:
+                anchors.append({
+                    "x": round(gcx, 1),
+                    "y": round(gy1 + gh * 0.25, 1),
+                    "source": f"inferred_table_{gi}",
+                    "mode": "point",
+                    "bbox": [gx1, gy1, gx2, gy2],
+                })
+        if anchors:
+            return anchors
 
-    return anchors
+    # Final universal fallback: face toward the center of the room
+    return [{
+        "x": round(width * 0.5, 1),
+        "y": round(height * 0.58, 1),
+        "source": "room_center",
+        "mode": "point",
+        "bbox": None,
+    }]
 
 
 def _normalize_focal_points(
@@ -264,13 +335,31 @@ def _wrap_angle_deg(angle: float) -> float:
     return ((angle + 180.0) % 360.0) - 180.0
 
 
+def _bbox_edge_distance_norm(
+    box: list[float],
+    anchor: dict[str, Any],
+    width: int,
+    height: int,
+) -> float:
+    """Normalized distance from box center to nearest point of anchor bbox (or anchor point)."""
+    cx = (box[0] + box[2]) * 0.5
+    cy = (box[1] + box[3]) * 0.5
+    ab = anchor.get("bbox")
+    if ab and len(ab) == 4:
+        nx = max(float(ab[0]), min(cx, float(ab[2])))
+        ny = max(float(ab[1]), min(cy, float(ab[3])))
+    else:
+        nx, ny = float(anchor["x"]), float(anchor["y"])
+    return ((nx - cx) / max(width, 1)) ** 2 + ((ny - cy) / max(height, 1)) ** 2
+
+
 def _compute_facing_yaw_deg(
     box: list[float],
     anchor: dict[str, Any] | None,
     category: str,
     perspective_depth_scale: float = 1.5,
 ) -> float:
-    """Compute room-relative yaw in degrees.
+    """Compute room-relative yaw in degrees for ANY furniture category.
 
     Convention (matching triposr_worker.py):
         0 deg   = facing straight toward camera (front view)
@@ -278,12 +367,6 @@ def _compute_facing_yaw_deg(
        -90 deg  = facing viewer's left
        180 deg  = facing straight away from camera (back view)
     """
-    cat = category.lower()
-    if cat in _NON_DIRECTIONAL_CATEGORIES:
-        return 0.0
-    if cat in _SURFACE_CATEGORIES:
-        return 18.0  # classic flattering 3/4 view for tables
-
     if anchor is None:
         return 0.0
 
@@ -299,18 +382,24 @@ def _compute_facing_yaw_deg(
     dx = float(anchor["x"]) - cx
     dy = float(anchor["y"]) - seat_y
     if abs(dx) < 2.0 and abs(dy) < 2.0:
-        return 180.0
+        return 0.0
 
     # Perspective squash: vertical image distance covers more floor depth than horizontal
     yaw = math.degrees(math.atan2(dx, dy * perspective_depth_scale))
     return round(_wrap_angle_deg(yaw), 1)
 
 
-def _estimate_camera_elevation(box: list[float], image_height: int) -> float:
-    """Estimate natural interior camera elevation (degrees) from vertical seat position."""
+def _estimate_camera_elevation(box: list[float], image_height: int, category: str = "chair") -> float:
+    """Estimate natural camera elevation (degrees) in the leveled 3D frame."""
     _, y1, _, y2 = box
-    seat_y = y1 + (y2 - y1) * 0.55
-    rel = (seat_y / max(float(image_height), 1.0)) - 0.40
+    center_y = y1 + (y2 - y1) * 0.55
+    rel = (center_y / max(float(image_height), 1.0)) - 0.40
+    cat = category.lower()
+    if cat in _SURFACE_CATEGORIES:
+        # Tables and TV stands look most natural from a slightly higher floor-level angle
+        return round(float(np.clip(12.0 + rel * 22.0, 8.0, 20.0)), 1)
+    if cat in {"lamp", "decor"}:
+        return round(float(np.clip(6.0 + rel * 18.0, 4.0, 14.0)), 1)
     return round(float(np.clip(7.0 + rel * 26.0, 5.0, 18.0)), 1)
 
 
@@ -324,6 +413,7 @@ def compute_placement_plan(
     category: str = "chair",
     yaw_offsets: dict[int, float] | list[float] | None = None,
     use_auto_anchors: bool = True,
+    enabled_indices: set[int] | list[int] | None = None,
 ) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
     """Build deterministic placement entries (sorted back-to-front by foot y2)."""
     width, height = image_size
@@ -340,7 +430,10 @@ def compute_placement_plan(
         src_mask = None
         mp = p.get("mask_path")
         if mp and Path(mp).is_file():
-            m = cv2.imread(str(mp), cv2.IMREAD_GRAYSCALE)
+            try:
+                m = np.asarray(Image.open(mp).convert("L"), dtype=np.uint8)
+            except Exception:
+                m = None
             if m is not None:
                 if m.shape != (height, width):
                     m = cv2.resize(m, (width, height), interpolation=cv2.INTER_NEAREST)
@@ -391,18 +484,21 @@ def compute_placement_plan(
             placement_masks=raw_items,
             detected_objects=detected_objects,
             removal_mask=removal_mask,
+            category=category,
         )
 
+    enabled_set = set(enabled_indices) if enabled_indices is not None else None
     plan: list[dict[str, Any]] = []
     for pos_idx, item in enumerate(raw_items):
+        if enabled_set is not None and item["index"] not in enabled_set:
+            continue
         x1, y1, x2, y2 = item["bbox"]
         cx, cy = (x1 + x2) * 0.5, (y1 + y2) * 0.5
         nearest = None
         if anchors:
             nearest = min(
                 anchors,
-                key=lambda a: ((a["x"] - cx) / max(width, 1)) ** 2
-                + ((a["y"] - cy) / max(height, 1)) ** 2,
+                key=lambda a: _bbox_edge_distance_norm(item["bbox"], a, width, height),
             )
         yaw = _compute_facing_yaw_deg(item["bbox"], nearest, category=category)
         if yaw_offsets is not None:
@@ -412,7 +508,7 @@ def compute_placement_plan(
             elif isinstance(yaw_offsets, (list, tuple)) and pos_idx < len(yaw_offsets):
                 offset = float(yaw_offsets[pos_idx])
             yaw = round(_wrap_angle_deg(yaw + offset), 1)
-        elev = _estimate_camera_elevation(item["bbox"], height)
+        elev = _estimate_camera_elevation(item["bbox"], height, category=category)
 
         plan.append({
             **item,
@@ -439,12 +535,13 @@ def render_orientation_preview(
     scale = max(1.0, min(base.width, base.height) / 520.0)
     lw = max(2, int(round(2.2 * scale)))
 
-    # Draw table/island anchors
+    # Draw target anchors with compact short labels (A1, A2...)
     for ai, a in enumerate(anchors or [], start=1):
         ax, ay = float(a["x"]), float(a["y"])
         r = max(5, int(round(6 * scale)))
         draw.ellipse((ax - r, ay - r, ax + r, ay + r), fill=(255, 145, 0), outline=(255, 255, 255), width=max(1, lw // 2))
-        draw.text((ax + r + 3, ay - r), f"T{ai}", fill=(255, 230, 120))
+        src_name = str(a.get("source") or f"A{ai}").replace("detected:", "")
+        draw.text((ax + r + 3, ay - r), f"A{ai}:{src_name[:10]}", fill=(255, 230, 120))
 
     for p in placements:
         x1, y1, x2, y2 = p["bbox"]
@@ -476,7 +573,7 @@ def render_orientation_preview(
 def _product_cache_dir(product_image_path: Path) -> Path:
     stat = product_image_path.stat()
     digest = hashlib.sha1(
-        f"{product_image_path.resolve()}|{stat.st_size}|{int(stat.st_mtime)}|v2".encode("utf-8")
+        f"{product_image_path.resolve()}|{stat.st_size}|{int(stat.st_mtime)}|v4".encode("utf-8")
     ).hexdigest()[:16]
     return _MODEL_CACHE_ROOT / digest
 
@@ -484,7 +581,7 @@ def _product_cache_dir(product_image_path: Path) -> Path:
 def _run_triposr_views(
     product_image_path: Path,
     category: str,
-    view_specs: list[dict[str, float]],
+    view_specs: list[dict[str, Any]],
     render_size: int = 384,
 ) -> list[Image.Image]:
     """Render exact RGBA views of the catalog product via cached TripoSR scene_codes."""
@@ -499,12 +596,16 @@ def _run_triposr_views(
 
     cache_dir = _product_cache_dir(product_image_path)
     cache_dir.mkdir(parents=True, exist_ok=True)
-    # Deduplicate rounded (yaw, elev) requests so identical angles only render once
-    unique_keys: list[tuple[float, float]] = []
-    key_to_idx: dict[tuple[float, float], int] = {}
+    # Deduplicate rounded (yaw, elev, direct_cutout) requests so identical views only render once
+    unique_keys: list[tuple[float, float, bool]] = []
+    key_to_idx: dict[tuple[float, float, bool], int] = {}
     request_indices: list[int] = []
     for spec in view_specs:
-        key = (round(float(spec["yaw_deg"]), 1), round(float(spec["elevation_deg"]), 1))
+        key = (
+            round(float(spec["yaw_deg"]), 1),
+            round(float(spec["elevation_deg"]), 1),
+            bool(spec.get("direct_cutout", False)),
+        )
         if key not in key_to_idx:
             key_to_idx[key] = len(unique_keys)
             unique_keys.append(key)
@@ -514,12 +615,13 @@ def _run_triposr_views(
         tmp_dir = Path(tmp)
         views_cfg = []
         out_paths: list[Path] = []
-        for ui, (yaw_d, elev_d) in enumerate(unique_keys):
+        for ui, (yaw_d, elev_d, direct_cutout) in enumerate(unique_keys):
             op = tmp_dir / f"view_{ui}.png"
             out_paths.append(op)
             views_cfg.append({
                 "yaw_deg": yaw_d,
                 "elevation_deg": elev_d,
+                "direct_cutout": direct_cutout,
                 "output_path": str(op),
                 "size": render_size,
             })
@@ -677,6 +779,7 @@ def _draw_contact_shadows(
 def _scale_preserving_aspect(
     rgba: Image.Image,
     target_box: list[float],
+    category: str = "chair",
 ) -> tuple[Image.Image, int, int]:
     """Scale rendered RGBA uniformly so the product NEVER stretches or distorts."""
     x1, y1, x2, y2 = target_box
@@ -686,14 +789,21 @@ def _scale_preserving_aspect(
     cropped = _crop_rgba_tight(rgba)
     cw, ch = max(1, cropped.width), max(1, cropped.height)
 
-    # Fit cleanly inside height while preventing overly narrow/wide mismatch (e.g. tall bar stools
-    # replaced with a dining chair): keep natural aspect ratio at 100% fidelity!
-    scale_h = bh / ch
-    scale_w = (bw * 1.18) / cw
-    scale = min(scale_h, scale_w)
-    # Don't shrink too tiny on very narrow side-profile masks
-    min_scale = (bh * 0.72) / ch
-    scale = max(scale, min(min_scale, (bw * 1.38) / cw))
+    cat = category.lower()
+    if cat in _SURFACE_CATEGORIES or cat == "storage":
+        # Wide furniture (tables, TV stands): match the target width closely while keeping height reasonable.
+        scale_w = (bw * 1.05) / cw
+        scale_h = (bh * 1.18) / ch
+        scale = min(scale_w, scale_h)
+        min_scale = (bw * 0.85) / cw
+        scale = max(scale, min(min_scale, (bh * 1.45) / ch))
+    else:
+        scale_h = bh / ch
+        scale_w = (bw * 1.18) / cw
+        scale = min(scale_h, scale_w)
+        # Don't shrink too tiny on very narrow side-profile masks
+        min_scale = (bh * 0.72) / ch
+        scale = max(scale, min(min_scale, (bw * 1.38) / cw))
 
     new_w = max(8, int(round(cw * scale)))
     new_h = max(8, int(round(ch * scale)))
@@ -783,7 +893,10 @@ def _build_foreground_occluder_mask(
             m_path = _ROOT_DIR / "output" / mp
         if not m_path.is_file():
             continue
-        om = cv2.imread(str(m_path), cv2.IMREAD_GRAYSCALE)
+        try:
+            om = np.asarray(Image.open(m_path).convert("L"), dtype=np.uint8)
+        except Exception:
+            continue
         if om is None:
             continue
         if om.shape != (height, width):
@@ -945,9 +1058,11 @@ def generate_interior(
     detected_objects: list[dict[str, Any]] | None = None,
     product_category: str = "chair",
     yaw_offsets: dict[int, float] | list[float] | None = None,
+    enabled_indices: set[int] | list[int] | None = None,
     method: str = "triposr_3d",
     harmonize: bool = True,
     add_shadow: bool = True,
+    prefer_direct_cutout: bool = False,
     negative_prompt: str = "blurry, deformed, distorted, floating, missing legs, extra legs, wrong color, text, watermark",
     seed: int = 42,
     max_side: int = 640,
@@ -978,6 +1093,7 @@ def generate_interior(
         category=product_category,
         yaw_offsets=yaw_offsets,
         use_auto_anchors=True,
+        enabled_indices=enabled_indices,
     )
     if not plan:
         raise ValueError("Không tìm thấy vị trí hợp lệ nào trong mask để đặt nội thất mới.")
@@ -987,7 +1103,11 @@ def generate_interior(
         _release_cleanup_pipeline()
 
         view_specs = [
-            {"yaw_deg": p["yaw_deg"], "elevation_deg": p["elevation_deg"]}
+            {
+                "yaw_deg": p["yaw_deg"],
+                "elevation_deg": p["elevation_deg"],
+                "direct_cutout": bool(prefer_direct_cutout and abs(float(p["yaw_deg"])) <= 3.0),
+            }
             for p in plan[:12]
         ]
         rendered_views = _run_triposr_views(
@@ -1000,7 +1120,7 @@ def generate_interior(
         orig_rgb = np.asarray(original, dtype=np.uint8)
         result_rgb = orig_rgb.copy()
         for p, rgba in zip(plan[:12], rendered_views):
-            scaled_rgba, paste_x, paste_y = _scale_preserving_aspect(rgba, p["bbox"])
+            scaled_rgba, paste_x, paste_y = _scale_preserving_aspect(rgba, p["bbox"], category=product_category)
             result_rgb = _composite_rgba_onto(
                 canvas_rgb=result_rgb,
                 obj_rgba=scaled_rgba,
