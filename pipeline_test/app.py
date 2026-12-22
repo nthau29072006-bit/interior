@@ -3,7 +3,6 @@
 from pathlib import Path
 import sys
 
-import cv2
 import numpy as np
 import streamlit as st
 from PIL import Image
@@ -223,7 +222,7 @@ if "result" in st.session_state:
         ]
         placement_boxes = [placement["bbox"] for placement in placement_masks]
         image_width, image_height = Image.open(image_path).size
-        removal_mask_arr = cv2.imread(str(cleanup["mask_path"]), cv2.IMREAD_GRAYSCALE)
+        removal_mask_arr = np.asarray(Image.open(cleanup["mask_path"]).convert("L"), dtype=np.uint8)
         auto_anchors = detect_focal_points(
             image_size=(image_width, image_height),
             placement_masks=placement_masks,
@@ -256,11 +255,11 @@ if "result" in st.session_state:
                 d2x = int(round(auto_anchors[1]["x"] / image_width * 100)) if len(auto_anchors) >= 2 else 80
                 d2y = int(round(auto_anchors[1]["y"] / image_height * 100)) if len(auto_anchors) >= 2 else 65
                 anchor_cols = st.columns(2)
-                t1x = anchor_cols[0].slider("Bàn/đảo 1: ngang (%)", 0, 100, d1x, key="table1_x")
-                t1y = anchor_cols[0].slider("Bàn/đảo 1: dọc (%)", 0, 100, d1y, key="table1_y")
-                enable_t2 = anchor_cols[1].checkbox("Dùng điểm bàn/đảo 2", value=len(auto_anchors) >= 2)
-                t2x = anchor_cols[1].slider("Bàn/đảo 2: ngang (%)", 0, 100, d2x, key="table2_x", disabled=not enable_t2)
-                t2y = anchor_cols[1].slider("Bàn/đảo 2: dọc (%)", 0, 100, d2y, key="table2_y", disabled=not enable_t2)
+                t1x = anchor_cols[0].slider("Bàn/đảo 1: ngang (%)", 0, 100, d1x, key=f"table1_x_{image_path.stem}")
+                t1y = anchor_cols[0].slider("Bàn/đảo 1: dọc (%)", 0, 100, d1y, key=f"table1_y_{image_path.stem}")
+                enable_t2 = anchor_cols[1].checkbox("Dùng điểm bàn/đảo 2", value=len(auto_anchors) >= 2, key=f"enable_t2_{image_path.stem}")
+                t2x = anchor_cols[1].slider("Bàn/đảo 2: ngang (%)", 0, 100, d2x, key=f"table2_x_{image_path.stem}", disabled=not enable_t2)
+                t2y = anchor_cols[1].slider("Bàn/đảo 2: dọc (%)", 0, 100, d2y, key=f"table2_y_{image_path.stem}", disabled=not enable_t2)
                 manual_anchors = [(round(image_width * t1x / 100), round(image_height * t1y / 100))]
                 if enable_t2:
                     manual_anchors.append((round(image_width * t2x / 100), round(image_height * t2y / 100)))
@@ -285,7 +284,7 @@ if "result" in st.session_state:
                         180,
                         0,
                         step=5,
-                        key=f"yaw_nudge_{p_item['index']}_{image_path.stem}",
+                        key=f"yaw_nudge_{product_category}_{p_item['index']}_{image_path.stem}",
                     )
                     yaw_offsets[p_item["index"]] = float(nudge)
                 plan_preview, effective_anchors = compute_placement_plan(
@@ -306,7 +305,9 @@ if "result" in st.session_state:
                 )
                 st.image(preview_img, caption="Xem trước vị trí & hướng xoay dự kiến", width="stretch")
 
-        if st.button("Tạo ảnh thiết kế"):
+        if not product_reference:
+            st.warning(f"Không tìm thấy file ảnh catalog cho '{product_name}'.")
+        if st.button("Tạo ảnh thiết kế", disabled=not product_reference):
             st.session_state.pop("generated_image", None)
             style = str(analysis.get("style") or chosen_item.get("style") or "modern").split()[0]
             generation_prompt = (
